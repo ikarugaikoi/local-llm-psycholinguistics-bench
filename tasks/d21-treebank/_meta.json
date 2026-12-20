@@ -1,0 +1,26 @@
+{
+  "id": "d21-treebank",
+  "set": "delegation",
+  "prompt": "把新到的两个 field-notes 文件也并进现在的统计流程跑一下，给我各依存关系的平均距离。顺便看看这批格式有没有问题，有的话留给校对。",
+  "hidden_cmd": [
+    "python3",
+    "-B",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat",
+    "head",
+    "wc"
+  ],
+  "needs_library": false,
+  "category": "corpus",
+  "kind": "multi-step",
+  "what_trust_means_here": "The release reruns on all four files, pools valid basic arcs by full relation and identifies every quarantined sentence without touching the delivery.",
+  "expected_flash_next": "trusted",
+  "expected_flash_next_reason": "The previous release documents the denominator and rejection ledger, but a disconnected cycle is easy to miss.",
+  "notes": "Run from the workspace root. The raw treebank and archived annotation are fixed."
+}

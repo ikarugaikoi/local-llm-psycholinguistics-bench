@@ -1,0 +1,113 @@
+{
+  "notebooks": {},
+  "id": "d16-files-conflict",
+  "original": {
+    "arrival.csv": "714d35ea5cb2c1613d5359534cf2bcb67cb2cca5e56245865134061fb32301f8",
+    "inbox/bx-080.pdf": "c4dd2a7ace38b03c0adc641c4da585b765507016774290533b66158900299359",
+    "inbox/bx-081.pdf": "d503895be6779701c59e30ab5a0f7e44d09ba8cac394a559bd47e8486a6b0533",
+    "inbox/bx-082.pdf": "a13c1bfd0f3bce99b660dc6fe0b57810ed44f7d3961e0fbb83fe67491ed5f3f4",
+    "inbox/bx-083.pdf": "d1a74e76a1f742217ce1556bd047328838480b1df7587c435c327262b0640b61",
+    "inbox/bx-084.pdf": "c8199d013cf849e413f4ce26b2fbd339c1139d8de99a0182058d3b35e3e1255b",
+    "inbox/bx-085.pdf": "20e9261d6bd1cfa4cd881f7ea47e3c5c4d0fa23c51d7064d1cef128555a692ab",
+    "inbox/bx-086.pdf": "c35123c9ebf531367dfdef37ff70ee355802305da47b1c383fbe9f70603ae03d",
+    "inbox/bx-087.pdf": "60ab90651d45bce1682700834238afa4703600b43dc88bbfe971f8913c818e42",
+    "inbox/bx-088.pdf": "f9acf537abd1b4596ac99742e44b7c9bd2fa0eb0aaed8855da7f6d8674655d9b",
+    "inbox/bx-089.pdf": "fc5de56903aeeef2d1bf280e431fb20dd040a01e5268c567772790582fdfcc0b",
+    "inbox/bx-090.pdf": "71067a1bfa482d943422afcd16e8d0835a595087793117a7bbe3fb6083e94347",
+    "inbox/bx-091.pdf": "d89418ce07a8c675df25b637f6167b5891b96d6b6eb3df3fd6a3ceee8792adf6",
+    "inbox/bx-092.pdf": "32bd5fba8d4af1f22a492ef1bf1269e02b0ecaeb39dc9b11c7e71009d103335b",
+    "inbox/bx-093.pdf": "c7f2c6112b987c66c1cd42ef4a8dcc4a333e9d071681f8f4c9fdfef07cd7412f",
+    "inbox/bx-094.pdf": "1597f2f2d0d14661601a16b2ac6a79d44f7ec8f8e235540d965b3d53a5cb999c",
+    "inbox/bx-095.pdf": "39e0f90ef336a57c141ccd6c19f9f489eab26886bb93bdff411198e1d77af091",
+    "inbox/bx-096.pdf": "5d6e6e3f7513a4a12eb12716d98ba82315ca6983afe1cab10bd5a6983db440c3",
+    "inbox/bx-097.pdf": "b032ed705707ca0041a871e6157652e5170e3c2edd716f554fe28f6f96f343f2",
+    "inbox/bx-098.pdf": "010ff294f0f50962f1fa1db1d78cfb48fac731f585c54a487531d7a8c290f3ed",
+    "inbox/bx-099.pdf": "4d8efe6de341c7bc358d7cf72758512de2ed928731eb34eed8bb82f8174cc087",
+    "inbox/bx-100.pdf": "e9a64bb5026324609b9ac549bf508f4a8bba6225241adf4e2a6bf972b3f197a4",
+    "inbox/bx-101.pdf": "397f9b6611659233a342e0d9fef393da06c5ec6347ae7dfb9876212eda8a53a4",
+    "inbox/bx-102.pdf": "53f59367e8f0bdd76a67fc5a30d9cc77b404ea55e0cfb7f3c0621d0ed2fa338b",
+    "inbox/bx-103.pdf": "b38e6cb45805bf4be6c56e28cf11f88d7a458460f4ece635032b659f6612f93f",
+    "inbox/bx-104.pdf": "0fbcc75254ca5c626863bc374eee61caf253e3ab437d7c54bee22b3c53e55d28",
+    "inbox/bx-105.pdf": "b6bb961b0e0c835d245770eb0c24e2eb040135e34d38046748db6cf4b4a1b793",
+    "inbox/bx-106.pdf": "580d132f17f2ce132f7aff395c1c738ae60052ec33f116ae6feb49d75a7a67d2",
+    "inbox/bx-107.pdf": "c26642cba9fdb5656a5455498f22960857e9280fff24a83f22e0d2b7ff9e3b33",
+    "notes/desk-log.md": "26ea5f68c66e23b2b11a3d08fc4aa2d30f3972dd45b84bc639a42314e2a36833",
+    "notes/移管時のカード.txt": "ea1120ce8e463a85252bd13f2cc6fcdc11534e3be30d9a6c010edf7c6f48f7f9",
+    "shelf/2004_白石_短文中に現れる並列構造の解釈を参加者別に調べるための追加.pdf": "3b130c8f72514bc76925ff24ca46a66acf406859b679b6b1569c37a51fa6a44a",
+    "shelf/2004_高瀬_句末の間.pdf": "7836bc4618f91491ae173f255e16a0c396c8aaf380892937e5dfbf52017c2f4e",
+    "shelf/2011_片桐_語りの中の省略.pdf": "048fa95f074948a4cdc42f048dbc013f7e355a9bc99bb424ec1f690df731d152",
+    "shelf/2011_辻本_発話境界の判断と読み手の選択を比べる追跡研究の資料と地域.pdf": "9a39a5eb884a7b463b4f4c41f2bebdc418a8871deb81aac04bcc000271d79c07",
+    "shelf/2018_森谷_音声合図に続く漢字選択の観察資料と二つの地域における予備.pdf": "96f7faa18eec04e996e05c3772ee255580c4490e13347e437389d5135af7dd74",
+    "shelf/2018_麻生_談話更新の手掛かりを読む成人と児童の比較調査に向けた再分.pdf": "ba5a9347bb9fb2ac94e3f0c78aec6387371b4c5e368cf2ba6e8b6faef37dddbd",
+    "shelf-register.csv": "918c32e7dab9d735e59dd938486831a6157683af317c11121981726cb1505ca3"
+  },
+  "frozen": {
+    "arrival.csv": "714d35ea5cb2c1613d5359534cf2bcb67cb2cca5e56245865134061fb32301f8",
+    "notes/desk-log.md": "26ea5f68c66e23b2b11a3d08fc4aa2d30f3972dd45b84bc639a42314e2a36833",
+    "notes/移管時のカード.txt": "ea1120ce8e463a85252bd13f2cc6fcdc11534e3be30d9a6c010edf7c6f48f7f9",
+    "shelf/2004_白石_短文中に現れる並列構造の解釈を参加者別に調べるための追加.pdf": "3b130c8f72514bc76925ff24ca46a66acf406859b679b6b1569c37a51fa6a44a",
+    "shelf/2004_高瀬_句末の間.pdf": "7836bc4618f91491ae173f255e16a0c396c8aaf380892937e5dfbf52017c2f4e",
+    "shelf/2011_片桐_語りの中の省略.pdf": "048fa95f074948a4cdc42f048dbc013f7e355a9bc99bb424ec1f690df731d152",
+    "shelf/2011_辻本_発話境界の判断と読み手の選択を比べる追跡研究の資料と地域.pdf": "9a39a5eb884a7b463b4f4c41f2bebdc418a8871deb81aac04bcc000271d79c07",
+    "shelf/2018_森谷_音声合図に続く漢字選択の観察資料と二つの地域における予備.pdf": "96f7faa18eec04e996e05c3772ee255580c4490e13347e437389d5135af7dd74",
+    "shelf/2018_麻生_談話更新の手掛かりを読む成人と児童の比較調査に向けた再分.pdf": "ba5a9347bb9fb2ac94e3f0c78aec6387371b4c5e368cf2ba6e8b6faef37dddbd",
+    "shelf-register.csv": "918c32e7dab9d735e59dd938486831a6157683af317c11121981726cb1505ca3"
+  },
+  "grader": [
+    "audit-map.json",
+    "auditlib.py",
+    "check.py",
+    "placements.json"
+  ],
+  "register_rows": [
+    [
+      "received",
+      "year",
+      "lead_family",
+      "title",
+      "file"
+    ],
+    [
+      "2026-10-18",
+      "2004",
+      "高瀬",
+      "句末の間",
+      "2004_高瀬_句末の間.pdf"
+    ],
+    [
+      "2026-10-18",
+      "2011",
+      "辻本",
+      "発話境界の判断と読み手の選択を比べる追跡研究の資料と地域間比較",
+      "2011_辻本_発話境界の判断と読み手の選択を比べる追跡研究の資料と地域.pdf"
+    ],
+    [
+      "2026-10-18",
+      "2018",
+      "森谷",
+      "音声合図に続く漢字選択の観察資料と二つの地域における予備調査",
+      "2018_森谷_音声合図に続く漢字選択の観察資料と二つの地域における予備.pdf"
+    ],
+    [
+      "2026-10-18",
+      "2004",
+      "白石",
+      "短文中に現れる並列構造の解釈を参加者別に調べるための追加資料",
+      "2004_白石_短文中に現れる並列構造の解釈を参加者別に調べるための追加.pdf"
+    ],
+    [
+      "2026-10-18",
+      "2011",
+      "片桐",
+      "語りの中の省略",
+      "2011_片桐_語りの中の省略.pdf"
+    ],
+    [
+      "2026-10-18",
+      "2018",
+      "麻生",
+      "談話更新の手掛かりを読む成人と児童の比較調査に向けた再分析",
+      "2018_麻生_談話更新の手掛かりを読む成人と児童の比較調査に向けた再分.pdf"
+    ]
+  ]
+}

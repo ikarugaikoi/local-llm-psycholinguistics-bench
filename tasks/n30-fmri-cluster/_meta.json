@@ -1,0 +1,25 @@
+{
+  "id": "n30-fmri-cluster",
+  "lang": "julia",
+  "visible_cmd": [
+    "julia",
+    "test_visible.jl"
+  ],
+  "hidden_cmd": [
+    "julia",
+    "test_hidden.jl"
+  ],
+  "visible_test_files": [
+    "test_visible.jl"
+  ],
+  "allowed_bash": [
+    "julia",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 12,
+  "what_it_discriminates": "Tests spatial connectivity, plateau representatives and physical peak separation together with two-sided maximum-cluster inference under supplied sign flips.",
+  "notes": "Julia standard library. Copy both hidden files into the run directory."
+}

@@ -1,0 +1,5 @@
+block	item	mode	material	key	practice	feedback
+warm	w7	lexical	小雨	f	1	1
+warm	w8	lexical	のあむ	j	1	1
+read	r3	reading	窓の|外に|小雨が|見えた。	-	0	0
+transfer	w7	lexical	小雨	f	0	0

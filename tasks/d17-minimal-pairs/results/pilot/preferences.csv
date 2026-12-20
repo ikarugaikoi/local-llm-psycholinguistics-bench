@@ -1,0 +1,11 @@
+model,sheet,pairs,preferred,tied,pct
+Aoba-S,case_frame,12,9,1,75.0
+Aoba-S,finite_quote,14,9,0,64.3
+Aoba-S,shika,11,10,0,90.9
+Aoba-S,te_aspect,16,11,2,68.8
+Aoba-S,pooled,53,39,3,73.6
+Kiri-Tiny,case_frame,12,7,2,58.3
+Kiri-Tiny,finite_quote,14,5,2,35.7
+Kiri-Tiny,shika,11,8,0,72.7
+Kiri-Tiny,te_aspect,16,9,0,56.2
+Kiri-Tiny,pooled,53,29,4,54.7

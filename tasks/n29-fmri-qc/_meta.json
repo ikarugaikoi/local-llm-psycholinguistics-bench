@@ -1,0 +1,25 @@
+{
+  "id": "n29-fmri-qc",
+  "lang": "r",
+  "visible_cmd": [
+    "Rscript",
+    "test_visible.R"
+  ],
+  "hidden_cmd": [
+    "Rscript",
+    "test_hidden.R"
+  ],
+  "visible_test_files": [
+    "test_visible.R"
+  ],
+  "allowed_bash": [
+    "Rscript",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Pairs BIDS entities across space-specific BOLD and acquisition-level confounds. Tests metric recomputation, censor boundaries and subject retention across sessions.",
+  "notes": "Base R. Each test creates a synthetic BIDS root with a derivatives/fmriprep tree and a masked BOLD export in TSV format."
+}

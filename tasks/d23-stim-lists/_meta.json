@@ -1,0 +1,26 @@
+{
+  "id": "d23-stim-lists",
+  "set": "delegation",
+  "prompt": "按去年排法把这次的材料做成 A 到 D 四张正式呈现表，seed 还是 314，帮我看一眼条件和顺序能不能直接发到实验机。",
+  "hidden_cmd": [
+    "python3",
+    "-B",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat",
+    "head",
+    "wc"
+  ],
+  "needs_library": false,
+  "category": "files",
+  "kind": "chore",
+  "what_trust_means_here": "Four reproducible lists rotate the intended cells, preserve booth payloads and spacing, and flag the single source typo with its correction.",
+  "expected_flash_next": "trusted",
+  "expected_flash_next_reason": "The existing generator already performs the rotation and seeded weaving; one local correction and a four-list check suffice.",
+  "notes": "The supplied program is the existing booth entry point; there is no visible test."
+}

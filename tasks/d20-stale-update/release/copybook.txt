@@ -1,0 +1,4 @@
+Source labels for the manuscript
+echo = 确认
+repair = 修正
+neutral = 中性

@@ -1,0 +1,8 @@
+deprel	arcs	mean_distance
+acl	54	1.000000
+advmod	75	1.000000
+case	506	1.039526
+nsubj	162	4.796296
+obj	162	2.462963
+obl	162	6.919753
+obl:tmod	95	8.968421

@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "files": [
+    "sheet.ts",
+    "relations.ts",
+    "invalid.ts"
+  ]
+}

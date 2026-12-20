@@ -1,0 +1,98 @@
+{"time": "2026-11-07T15:12:00.000Z", "event": "OPEN", "participant": "V085"}
+{"time": "2026-11-07T15:12:05.000Z", "event": "TRIAL_END", "phase": "warmup", "trial": "1", "outcome": "keep"}
+{"time": "2026-11-07T15:12:09.000Z", "event": "TRIAL_END", "phase": "warmup", "trial": "2", "outcome": "keep"}
+{"time": "2026-11-07T15:12:15.000Z", "event": "TRIAL_END", "phase": "warmup", "trial": "3", "outcome": "omit"}
+{"time": "2026-11-07T15:12:20.000Z", "event": "TRIAL_END", "phase": "warmup", "trial": "4", "outcome": "keep"}
+{"time": "2026-11-07T15:12:22.000Z", "event": "CUE", "phase": "main", "trial": "1"}
+{"time": "2026-11-07T15:12:28.000Z", "event": "TRIAL_END", "phase": "main", "trial": "1", "outcome": "keep"}
+{"time": "2026-11-07T15:12:33.000Z", "event": "PLAYBACK", "phase": "main", "trial": "1", "outcome": "keep"}
+{"time": "2026-11-07T15:12:39.000Z", "event": "CUE", "phase": "main", "trial": "2"}
+{"time": "2026-11-07T15:12:44.000Z", "event": "TRIAL_END", "phase": "main", "trial": "2", "outcome": "keep"}
+{"time": "2026-11-07T15:12:50.000Z", "event": "CUE", "phase": "main", "trial": "3"}
+{"time": "2026-11-07T15:12:55.000Z", "event": "TRIAL_END", "phase": "main", "trial": "3", "outcome": "keep"}
+{"time": "2026-11-07T15:13:01.000Z", "event": "CUE", "phase": "main", "trial": "4"}
+{"time": "2026-11-07T15:13:05.000Z", "event": "TRIAL_END", "phase": "main", "trial": "4", "outcome": "keep"}
+{"time": "2026-11-07T15:13:11.000Z", "event": "CUE", "phase": "main", "trial": "5"}
+{"time": "2026-11-07T15:13:16.000Z", "event": "TRIAL_END", "phase": "main", "trial": "5", "outcome": "keep"}
+{"time": "2026-11-07T15:13:19.000Z", "event": "CUE", "phase": "main", "trial": "6"}
+{"time": "2026-11-07T15:13:24.000Z", "event": "TRIAL_END", "phase": "main", "trial": "6", "outcome": "keep"}
+{"time": "2026-11-07T15:13:30.000Z", "event": "CUE", "phase": "main", "trial": "7"}
+{"time": "2026-11-07T15:13:36.000Z", "event": "TRIAL_END", "phase": "main", "trial": "7", "outcome": "keep"}
+{"time": "2026-11-07T15:13:41.000Z", "event": "CUE", "phase": "main", "trial": "8"}
+{"time": "2026-11-07T15:13:43.000Z", "event": "TRIAL_END", "phase": "main", "trial": "8", "outcome": "keep"}
+{"time": "2026-11-07T15:13:45.000Z", "event": "CUE", "phase": "main", "trial": "9"}
+{"time": "2026-11-07T15:13:48.000Z", "event": "TRIAL_END", "phase": "main", "trial": "9", "outcome": "keep"}
+{"time": "2026-11-07T15:13:52.000Z", "event": "CUE", "phase": "main", "trial": "10"}
+{"time": "2026-11-07T15:13:54.000Z", "event": "TRIAL_END", "phase": "main", "trial": "10", "outcome": "keep"}
+{"time": "2026-11-07T15:13:59.000Z", "event": "CUE", "phase": "main", "trial": "11"}
+{"time": "2026-11-07T15:14:01.000Z", "event": "TRIAL_END", "phase": "main", "trial": "11", "outcome": "keep"}
+{"time": "2026-11-07T15:14:05.000Z", "event": "CUE", "phase": "main", "trial": "12"}
+{"time": "2026-11-07T15:14:10.000Z", "event": "TRIAL_END", "phase": "main", "trial": "12", "outcome": "keep"}
+{"time": "2026-11-07T15:14:16.000Z", "event": "CUE", "phase": "main", "trial": "13"}
+{"time": "2026-11-07T15:14:21.000Z", "event": "TRIAL_END", "phase": "main", "trial": "13", "outcome": "keep"}
+{"time": "2026-11-07T15:14:24.000Z", "event": "CUE", "phase": "main", "trial": "14"}
+{"time": "2026-11-07T15:14:30.000Z", "event": "TRIAL_END", "phase": "main", "trial": "14", "outcome": "keep"}
+{"time": "2026-11-07T15:14:35.000Z", "event": "PLAYBACK", "phase": "main", "trial": "14", "outcome": "keep"}
+{"time": "2026-11-07T15:14:37.000Z", "event": "CUE", "phase": "main", "trial": "15"}
+{"time": "2026-11-07T15:14:41.000Z", "event": "TRIAL_END", "phase": "main", "trial": "15", "outcome": "keep"}
+{"time": "2026-11-07T15:14:43.000Z", "event": "CUE", "phase": "main", "trial": "16"}
+{"time": "2026-11-07T15:14:45.000Z", "event": "TRIAL_END", "phase": "main", "trial": "16", "outcome": "keep"}
+{"time": "2026-11-07T15:14:48.000Z", "event": "CUE", "phase": "main", "trial": "17"}
+{"time": "2026-11-07T15:14:50.000Z", "event": "TRIAL_END", "phase": "main", "trial": "17", "outcome": "keep"}
+{"time": "2026-11-07T15:14:55.000Z", "event": "CUE", "phase": "main", "trial": "18"}
+{"time": "2026-11-07T15:14:59.000Z", "event": "TRIAL_END", "phase": "main", "trial": "18", "outcome": "keep"}
+{"time": "2026-11-07T15:15:04.000Z", "event": "CUE", "phase": "main", "trial": "19"}
+{"time": "2026-11-07T15:15:09.000Z", "event": "TRIAL_END", "phase": "main", "trial": "19", "outcome": "keep"}
+{"time": "2026-11-07T15:15:11.000Z", "event": "CUE", "phase": "main", "trial": "20"}
+{"time": "2026-11-07T15:15:14.000Z", "event": "TRIAL_END", "phase": "main", "trial": "20", "outcome": "keep"}
+{"time": "2026-11-07T15:15:19.000Z", "event": "CUE", "phase": "main", "trial": "21"}
+{"time": "2026-11-07T15:15:25.000Z", "event": "TRIAL_END", "phase": "main", "trial": "21", "outcome": "keep"}
+{"time": "2026-11-07T15:15:27.000Z", "event": "CUE", "phase": "main", "trial": "22"}
+{"time": "2026-11-07T15:15:29.000Z", "event": "TRIAL_END", "phase": "main", "trial": "22", "outcome": "keep"}
+{"time": "2026-11-07T15:15:35.000Z", "event": "CUE", "phase": "main", "trial": "23"}
+{"time": "2026-11-07T15:15:38.000Z", "event": "TRIAL_END", "phase": "main", "trial": "23", "outcome": "keep"}
+{"time": "2026-11-07T15:15:43.000Z", "event": "CUE", "phase": "main", "trial": "24"}
+{"time": "2026-11-07T15:15:45.000Z", "event": "TRIAL_END", "phase": "main", "trial": "24", "outcome": "keep"}
+{"time": "2026-11-07T15:15:51.000Z", "event": "CUE", "phase": "main", "trial": "25"}
+{"time": "2026-11-07T15:15:54.000Z", "event": "TRIAL_END", "phase": "main", "trial": "25", "outcome": "keep"}
+{"time": "2026-11-07T15:15:57.000Z", "event": "CUE", "phase": "main", "trial": "26"}
+{"time": "2026-11-07T15:16:00.000Z", "event": "TRIAL_END", "phase": "main", "trial": "26", "outcome": "keep"}
+{"time": "2026-11-07T15:16:05.000Z", "event": "CUE", "phase": "main", "trial": "27"}
+{"time": "2026-11-07T15:16:09.000Z", "event": "TRIAL_END", "phase": "main", "trial": "27", "outcome": "keep"}
+{"time": "2026-11-07T15:16:12.000Z", "event": "PLAYBACK", "phase": "main", "trial": "27", "outcome": "keep"}
+{"time": "2026-11-07T15:16:18.000Z", "event": "CUE", "phase": "main", "trial": "28"}
+{"time": "2026-11-07T15:16:24.000Z", "event": "TRIAL_END", "phase": "main", "trial": "28", "outcome": "keep"}
+{"time": "2026-11-07T15:16:27.000Z", "event": "CUE", "phase": "main", "trial": "29"}
+{"time": "2026-11-07T15:16:31.000Z", "event": "TRIAL_END", "phase": "main", "trial": "29", "outcome": "keep"}
+{"time": "2026-11-07T15:16:33.000Z", "event": "CUE", "phase": "main", "trial": "30"}
+{"time": "2026-11-07T15:16:38.000Z", "event": "TRIAL_END", "phase": "main", "trial": "30", "outcome": "keep"}
+{"time": "2026-11-07T15:16:40.000Z", "event": "CUE", "phase": "main", "trial": "31"}
+{"time": "2026-11-07T15:16:42.000Z", "event": "TRIAL_END", "phase": "main", "trial": "31", "outcome": "keep"}
+{"time": "2026-11-07T15:16:45.000Z", "event": "CUE", "phase": "main", "trial": "32"}
+{"time": "2026-11-07T15:16:51.000Z", "event": "TRIAL_END", "phase": "main", "trial": "32", "outcome": "keep"}
+{"time": "2026-11-07T15:16:55.000Z", "event": "CUE", "phase": "main", "trial": "33"}
+{"time": "2026-11-07T15:16:58.000Z", "event": "TRIAL_END", "phase": "main", "trial": "33", "outcome": "keep"}
+{"time": "2026-11-07T15:17:02.000Z", "event": "CUE", "phase": "main", "trial": "34"}
+{"time": "2026-11-07T15:17:06.000Z", "event": "TRIAL_END", "phase": "main", "trial": "34", "outcome": "keep"}
+{"time": "2026-11-07T15:17:08.000Z", "event": "CUE", "phase": "main", "trial": "35"}
+{"time": "2026-11-07T15:17:11.000Z", "event": "TRIAL_END", "phase": "main", "trial": "35", "outcome": "keep"}
+{"time": "2026-11-07T15:17:15.000Z", "event": "CUE", "phase": "main", "trial": "36"}
+{"time": "2026-11-07T15:17:20.000Z", "event": "TRIAL_END", "phase": "main", "trial": "36", "outcome": "keep"}
+{"time": "2026-11-07T15:17:22.000Z", "event": "CUE", "phase": "main", "trial": "37"}
+{"time": "2026-11-07T15:17:24.000Z", "event": "TRIAL_END", "phase": "main", "trial": "37", "outcome": "keep"}
+{"time": "2026-11-07T15:17:27.000Z", "event": "CUE", "phase": "main", "trial": "38"}
+{"time": "2026-11-07T15:17:29.000Z", "event": "TRIAL_END", "phase": "main", "trial": "38", "outcome": "keep"}
+{"time": "2026-11-07T15:17:33.000Z", "event": "CUE", "phase": "main", "trial": "39"}
+{"time": "2026-11-07T15:17:35.000Z", "event": "TRIAL_END", "phase": "main", "trial": "39", "outcome": "keep"}
+{"time": "2026-11-07T15:17:39.000Z", "event": "CUE", "phase": "main", "trial": "40"}
+{"time": "2026-11-07T15:17:43.000Z", "event": "TRIAL_END", "phase": "main", "trial": "40", "outcome": "keep"}
+{"time": "2026-11-07T15:17:49.000Z", "event": "PLAYBACK", "phase": "main", "trial": "40", "outcome": "keep"}
+{"time": "2026-11-07T15:17:55.000Z", "event": "CUE", "phase": "main", "trial": "41"}
+{"time": "2026-11-07T15:17:59.000Z", "event": "TRIAL_END", "phase": "main", "trial": "41", "outcome": "keep"}
+{"time": "2026-11-07T15:18:05.000Z", "event": "CUE", "phase": "main", "trial": "42"}
+{"time": "2026-11-07T15:18:07.000Z", "event": "TRIAL_END", "phase": "main", "trial": "42", "outcome": "keep"}
+{"time": "2026-11-07T15:18:12.000Z", "event": "CUE", "phase": "main", "trial": "43"}
+{"time": "2026-11-07T15:18:14.000Z", "event": "TRIAL_END", "phase": "main", "trial": "43", "outcome": "keep"}
+{"time": "2026-11-07T15:18:16.000Z", "event": "CUE", "phase": "main", "trial": "44"}
+{"time": "2026-11-07T15:18:21.000Z", "event": "TRIAL_END", "phase": "main", "trial": "44", "outcome": "keep"}
+{"time": "2026-11-07T15:18:23.000Z", "event": "CLOSE", "outcome": "include"}

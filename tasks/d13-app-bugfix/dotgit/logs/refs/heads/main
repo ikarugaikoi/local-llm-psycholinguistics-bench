@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 eda3efc952b6ce76e88a75531a3f0d7b40faa48a Nao Mori <booth@example.invalid> 1793748600 +0900	commit (initial): Run reading and decision blocks on the shared booth
+eda3efc952b6ce76e88a75531a3f0d7b40faa48a c5c8ff6ef844582afbaff438606fca72bf11830d Nao Mori <booth@example.invalid> 1794526200 +0900	commit: Expose the choice to the operator before feedback is dismissed
+c5c8ff6ef844582afbaff438606fca72bf11830d 7d1909f1740da02ef275a011b47545d3d411a0a5 Nao Mori <booth@example.invalid> 1795237200 +0900	commit: File report 17 with the operator's reproduction
+7d1909f1740da02ef275a011b47545d3d411a0a5 a7a810076793847d091e411e2ec070ac9fb49bf1 Nao Mori <booth@example.invalid> 1795314000 +0900	commit: Add read-only inspection of earlier sittings

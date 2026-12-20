@@ -1,0 +1,141 @@
+{
+  "cells": [
+    [
+      "Aoba-S",
+      "case_frame",
+      143,
+      104,
+      7
+    ],
+    [
+      "Kiri-Tiny",
+      "case_frame",
+      143,
+      80,
+      10
+    ],
+    [
+      "Mugi-M",
+      "case_frame",
+      143,
+      123,
+      1
+    ],
+    [
+      "Aoba-S",
+      "finite_quote",
+      118,
+      73,
+      5
+    ],
+    [
+      "Kiri-Tiny",
+      "finite_quote",
+      118,
+      48,
+      3
+    ],
+    [
+      "Mugi-M",
+      "finite_quote",
+      118,
+      89,
+      5
+    ],
+    [
+      "Aoba-S",
+      "shika",
+      169,
+      128,
+      7
+    ],
+    [
+      "Kiri-Tiny",
+      "shika",
+      169,
+      104,
+      10
+    ],
+    [
+      "Mugi-M",
+      "shika",
+      169,
+      141,
+      6
+    ],
+    [
+      "Aoba-S",
+      "te_aspect",
+      92,
+      65,
+      4
+    ],
+    [
+      "Kiri-Tiny",
+      "te_aspect",
+      92,
+      50,
+      1
+    ],
+    [
+      "Mugi-M",
+      "te_aspect",
+      92,
+      67,
+      5
+    ],
+    [
+      "Aoba-S",
+      "pooled",
+      522,
+      370,
+      23
+    ],
+    [
+      "Kiri-Tiny",
+      "pooled",
+      522,
+      282,
+      24
+    ],
+    [
+      "Mugi-M",
+      "pooled",
+      522,
+      420,
+      17
+    ]
+  ],
+  "initial": {
+    "analysis/pilot_eval.py": "fa9f0085e6dda82fd7aaa968e287cd330632001d9fd7083471508badfeaa0c88",
+    "group-meeting.md": "097bae179b2fe50bafd2a3c23aa3b24d86862978ad0358a3424e1ed45f401672",
+    "materials/README.md": "368131bd9add1321e35f671c55121db0649de45325e6ed9afdb0fecd2474a9b2",
+    "materials/pilot/case_frame.tsv": "9b21b511f42af6b4ff131713c4c51016e4a66f6330a500b47cf1dc9543dfdaa8",
+    "materials/pilot/finite_quote.tsv": "0dd79811c20c8c1c452f120f5b88c6ea188e9b0000dfb723b197109758cbb508",
+    "materials/pilot/shika.tsv": "0b07052af2b2a97c6149c3980d2bcaaf26ccb7af63be76d8f110fcd010e42cc0",
+    "materials/pilot/te_aspect.tsv": "bb145cee065f96c9023133907fc0e86ae23d4f110d889400d3b1ddb0194a0903",
+    "materials/winter/case_frame.tsv": "ba9ff82a4ac0fca21c4c738f2e241ff5da1f9aa0059fbd172363457498da4fb8",
+    "materials/winter/finite_quote.tsv": "7f8bdcb2b0e0c065c6fd526d6c76b901a706588314f27ddc5232ee92f990f6ae",
+    "materials/winter/shika.tsv": "43dec2f1077eddc9ef97f190ea503c72b47ad5b1d3837c6e6b309bdce132054a",
+    "materials/winter/te_aspect.tsv": "9cbd29e38407fb452b9a616bd58afc0668eb3450f3a18c36266f17274d6183c7",
+    "proofs/pilot.tsv": "9341f29a9210cb5e5c2187811ff0e054a80158de4aacaceed3bb701115e5631d",
+    "proofs/winter.tsv": "0354c0b0bde8a9b919b2c029ef4ca112805faefdc1d79e7c557cb2e9c2d648a0",
+    "receipts/pilot/Aoba-S.tsv": "0a0fdcbe1d69a6e51758955761c6f96e07ca6f794efc5be724bfef224beda637",
+    "receipts/pilot/Kiri-Tiny.tsv": "991368caa22378e4448bbe5376ce03e672347998cae2214ee9407528ed10373c",
+    "receipts/winter/Aoba-S.tsv": "c3cebfaf003020ebc574f339f79b1ee4db8bae92a296f6e978dd9630ee6cfaa3",
+    "receipts/winter/Kiri-Tiny.tsv": "a7d18b55ccfee711e78974c68dead6e3af5c2748b283192aa182708c68610eb7",
+    "receipts/winter/Mugi-M.tsv": "5f7748c635087de2aab2f92b79efab33c3abc3aea6a815b6ac10224c85cb3e61",
+    "results/pilot/briefing.md": "71dbf1305288446440977f32ce910c1f893e90ce2324724d16eea765d7192c49",
+    "results/pilot/preferences.csv": "db802f6e178619c3933b4d69a21193aabfe7ca9275aac31df0ac2a3f221282a2"
+  },
+  "mutable": [],
+  "protected_dirs": [
+    "materials",
+    "receipts",
+    "proofs",
+    "results/pilot"
+  ],
+  "appendable": {
+    "group-meeting.md": 481
+  }
+}

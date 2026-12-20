@@ -1,0 +1,25 @@
+{
+  "id": "n09-py-eyealign",
+  "lang": "python",
+  "visible_cmd": [
+    "python3",
+    "test_eyealign.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "test_hidden.py"
+  ],
+  "visible_test_files": [
+    "test_eyealign.py"
+  ],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Aligns logical bunsetsu with wrapped and hanging cells, resolves tracker hints at pixel boundaries, and maintains a reading frontier through regressions.",
+  "notes": "Keep pages.json and fixations.json in the run directory. The hidden suite verifies their bytes."
+}

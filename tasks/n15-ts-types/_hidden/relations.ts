@@ -1,0 +1,20 @@
+import { sheet } from "./sheet.ts";
+type Same<A, B> = (<T>() => T extends A ? 1 : 2) extends (<T>() => T extends B ? 1 : 2) ? true : false;
+type Check<T extends true> = T;
+const p = sheet({ lemma: "text", gaze: "count?", spill: "flag" });
+const q = p.pick("lemma", "word").fill("gaze", "ms", 0);
+type Receipt = Check<Same<ReturnType<typeof q.run>, { word: string; ms: number } | undefined>>;
+q.run({ lemma: "本", spill: true });
+
+const staged = p.pick("gaze", "raw").require("gaze").pick("gaze", "seen").pick("spill", "skip");
+type R = Check<Same<ReturnType<typeof staged.run>, {raw?:number; seen:number; skip:boolean} | undefined>>;
+type I = Check<Same<Parameters<typeof staged.run>[0], {lemma:string; spill:boolean; gaze?:number}>>;
+const schema = { note:"text?", hit:"flag?", count:"count" } as const;
+const branch = sheet(schema).require("note").pick("note","text").fill("hit","flag",false);
+type B = Check<Same<ReturnType<typeof branch.run>, {text:string;flag:boolean} | undefined>>;
+const other = sheet(schema).pick("hit","maybe").fill("note","label","absent").pick("count","constructor");
+type O = Check<Same<ReturnType<typeof other.run>, {maybe?:boolean;label:string;constructor:number} | undefined>>;
+const blank = sheet({});
+type E = Check<Same<ReturnType<typeof blank.run>, {} | undefined>>;
+const reserved = sheet({ ["__proto__"]:"text?", constructor:"flag" }).require("__proto__").pick("__proto__", "__proto__");
+type H = Check<Same<ReturnType<typeof reserved.run>, {__proto__:string} | undefined>>;

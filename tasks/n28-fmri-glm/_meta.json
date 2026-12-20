@@ -1,0 +1,25 @@
+{
+  "id": "n28-fmri-glm",
+  "lang": "python",
+  "visible_cmd": [
+    "python3",
+    "test_visible.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "test_hidden.py"
+  ],
+  "visible_test_files": [
+    "test_visible.py"
+  ],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "very-hard",
+  "est_minutes_strong_agent": 14,
+  "what_it_discriminates": "Tests sidecar-based sample timing, condition-wise modulation and named motion extraction alongside GLM inference. An independent QR oracle checks voxel-specific whitening and contrast standard errors.",
+  "notes": "NumPy and SciPy available. Copy demo/ recursively, including raw events, model.json and the synthetic fMRIPrep derivatives."
+}

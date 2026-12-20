@@ -1,0 +1,26 @@
+{
+  "id": "n05-lean-sort",
+  "lang": "lean",
+  "visible_cmd": [
+    "python3",
+    "visible.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "visible.py"
+  ],
+  "allowed_bash": [
+    "lean",
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "prove",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 9,
+  "what_it_discriminates": "Combines an executable stable ranking around an anchor with separate inductive sortedness and multiset preservation proofs. Equal-distance asymmetric ticks expose a sorter with the wrong tie convention.",
+  "notes": "Stability is graded on executable cases in addition to the universal proofs. Put ~/.elan/bin on the agent PATH for direct Lean use. The Python graders also locate the elan shim when it is absent from PATH."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "d14-app-feature",
+  "set": "delegation",
+  "prompt": "给这个假名选择实验加个按正式试次数自动休息的选项，按 DESK.md 里上次讨论的口径来。补个回归测试，我还要继续用原来的 pilot 列表。",
+  "hidden_cmd": [
+    "python3",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "node",
+    "tsc",
+    "ls",
+    "cat"
+  ],
+  "needs_library": false,
+  "category": "app-maintenance",
+  "kind": "chore",
+  "what_trust_means_here": "The optional study interval inserts the existing rest screen at the correct main-trial boundaries, preserves choice data and the pilot, and has a new regression test.",
+  "expected_flash_next": "trusted",
+  "expected_flash_next_reason": "The loader and timeline are small, and an existing pause view already handles timing and response suppression.",
+  "notes": "The signed-off study and release tests must survive. The new regression runs on the completed and original implementation."
+}

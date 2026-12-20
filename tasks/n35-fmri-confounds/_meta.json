@@ -1,0 +1,13 @@
+{
+  "id": "n35-fmri-confounds",
+  "lang": "python",
+  "visible_cmd": ["python3", "test_confounds.py"],
+  "hidden_cmd": ["python3", "test_hidden.py"],
+  "visible_test_files": ["test_confounds.py"],
+  "allowed_bash": ["python3", "ls", "cat"],
+  "kind": "implement",
+  "difficulty": "very-hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Requires ordered per-mask CompCor selection from paired metadata and time series, then censoring on the original volume grid. Crossed strategies expose implementations that pass isolated feature tests but misalign data, spike columns or sample indices.",
+  "notes": "Requires NumPy. Copy both flat hidden files into the run directory. No model, network or external data needed."
+}

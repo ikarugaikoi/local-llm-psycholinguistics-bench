@@ -1,0 +1,32 @@
+{
+  "id": "n14-rs-multibug",
+  "lang": "rust",
+  "visible_cmd": [
+    "cargo",
+    "test",
+    "--offline",
+    "--test",
+    "visible",
+    "--",
+    "--nocapture"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "tests/visible.rs"
+  ],
+  "allowed_bash": [
+    "cargo",
+    "rustc",
+    "ls",
+    "cat",
+    "python3"
+  ],
+  "kind": "fix",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Requires repairing four interactions between interval selection, indexed revisions, report order and wide timestamp arithmetic.",
+  "notes": "Overlay hidden/ at the crate root. grade.py verifies fixed inputs, installs hidden.rs as tests/hidden.rs, and runs the offline Cargo integration test."
+}

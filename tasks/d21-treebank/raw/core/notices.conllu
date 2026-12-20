@@ -1,0 +1,976 @@
+# newdoc id = D1-000
+# sent_id = n-001
+# text = 駅前で係員が手紙を見た。
+1	駅前	駅前	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	係員	係員	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	手紙	手紙	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-002
+# text = 先週、公園では職員が荷物を見た。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	10	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	職員	職員	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	荷物	荷物	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-003
+# text = 公園で係員が地図を探した。
+1	公園	公園	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	係員	係員	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	地図	地図	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-004
+# text = 先週、市場で記者が新しい手紙をそっと探した。
+1	先週	先週	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	市場	市場	NOUN	_	_	11	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	手紙	手紙	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-005
+# text = 先週、寺では先生が手紙をそっと見た。
+1	先週	先週	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	寺	寺	NOUN	_	_	11	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	先生	先生	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	手紙	手紙	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-006
+# text = 河原で記者が時計を並べた。
+1	河原	河原	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	記者	記者	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	時計	時計	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-007
+# text = 駅前で司書が荷物を見た。
+1	駅前	駅前	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	荷物	荷物	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-008
+# text = 昨日、駅前で先生が看板を探した。
+1	昨日	昨日	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	駅前	駅前	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	看板	看板	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-009
+# text = 今朝、公園では学生が資料をそっと調べた。
+1	今朝	今朝	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	11	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	学生	学生	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	資料	資料	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-010
+# text = 広場で職員が新しい地図をそっと探した。
+1	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	職員	職員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	地図	地図	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-011
+# text = 昨日、駅前で記者が荷物を並べた。
+1	昨日	昨日	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	駅前	駅前	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-012
+# text = 先週、寺で学生が新しい荷物を並べた。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	寺	寺	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	荷物	荷物	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-013
+# text = 駅前で先生が新しい資料をそっと探した。
+1	駅前	駅前	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# newdoc id = D1-013
+# sent_id = n-014
+# text = 昨日、市場で司書が時計を調べた。
+1	昨日	昨日	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	市場	市場	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	時計	時計	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-015
+# text = 広場で職員が新しい地図をそっと見た。
+1	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	職員	職員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	地図	地図	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-016
+# text = 今朝、河原で記者が荷物を探した。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	河原	河原	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-017
+# text = 昨日、寺で司書が新しい手紙をそっと見た。
+1	昨日	昨日	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	寺	寺	NOUN	_	_	11	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	手紙	手紙	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-018
+# text = 公園で記者が時計を調べた。
+1	公園	公園	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	記者	記者	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	時計	時計	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-019
+# text = 先週、公園で先生が新しい地図をそっと見た。
+1	先週	先週	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	11	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	先生	先生	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	地図	地図	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-020
+# text = 寺で先生が新しい地図を並べた。
+1	寺	寺	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	地図	地図	NOUN	_	_	8	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-021
+# text = 商店街で先生が荷物を探した。
+1	商店街	商店街	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	荷物	荷物	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-022
+# text = 昨日、寺で記者が手紙を見た。
+1	昨日	昨日	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	寺	寺	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	手紙	手紙	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-023
+# text = 寺で先生が新しい地図をそっと調べた。
+1	寺	寺	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	地図	地図	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-024
+# text = 市場で司書が時計をそっと並べた。
+1	市場	市場	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	時計	時計	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-025
+# text = 今朝、商店街で係員が荷物を調べた。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	商店街	商店街	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	係員	係員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-026
+# text = 今朝、公園で先生が地図を調べた。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	地図	地図	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# newdoc id = D1-026
+# sent_id = n-027
+# text = 商店街で係員が地図をそっと見た。
+1	商店街	商店街	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	係員	係員	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	地図	地図	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-028
+# text = 駅前で係員が新しい資料を調べた。
+1	駅前	駅前	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	係員	係員	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	資料	資料	NOUN	_	_	8	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-029
+# text = 先週、駅前で記者が新しい看板を並べた。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	駅前	駅前	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	看板	看板	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-030
+# text = 市場で司書が新しい地図を見た。
+1	市場	市場	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	地図	地図	NOUN	_	_	8	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-031
+# text = 先週、学校で記者が資料をそっと探した。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	学校	学校	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	資料	資料	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-032
+# text = 公園で係員が地図をそっと見た。
+1	公園	公園	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	係員	係員	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	地図	地図	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-033
+# text = 公園で先生が荷物を探した。
+1	公園	公園	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	荷物	荷物	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-034
+# text = 先週、商店街では職員が新しい荷物をそっと調べた。
+1	先週	先週	NOUN	_	_	12	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	12	punct	_	SpaceAfter=No
+3	商店街	商店街	NOUN	_	_	12	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	職員	職員	NOUN	_	_	12	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	新しい	新しい	ADJ	_	_	9	acl	_	SpaceAfter=No
+9	荷物	荷物	NOUN	_	_	12	obj	_	SpaceAfter=No
+10	を	を	ADP	_	_	9	case	_	SpaceAfter=No
+11	そっと	そっと	ADV	_	_	12	advmod	_	SpaceAfter=No
+12	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+13	。	。	PUNCT	_	_	12	punct	_	_
+
+# sent_id = n-035
+# text = 河原で先生が新しい資料をそっと並べた。
+1	河原	河原	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-036
+# text = 学校で学生が新しい手紙をそっと見た。
+1	学校	学校	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	学生	学生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	手紙	手紙	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-037
+# text = 駅前で記者が時計をそっと調べた。
+1	駅前	駅前	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	記者	記者	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	時計	時計	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-038
+# text = 昨日、公園では記者が新しい荷物を見た。
+1	昨日	昨日	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	11	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	記者	記者	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	新しい	新しい	ADJ	_	_	9	acl	_	SpaceAfter=No
+9	荷物	荷物	NOUN	_	_	11	obj	_	SpaceAfter=No
+10	を	を	ADP	_	_	9	case	_	SpaceAfter=No
+11	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-039
+# text = 寺で学生が資料を並べた。
+1	寺	寺	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	学生	学生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	資料	資料	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# newdoc id = D1-039
+# sent_id = n-040
+# text = 昨日、商店街で記者が荷物をそっと調べた。
+1	昨日	昨日	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	商店街	商店街	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-041
+# text = 今朝、広場で記者が荷物を調べた。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-042
+# text = 今朝、寺で記者が時計をそっと並べた。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	寺	寺	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	時計	時計	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-043
+# text = 市場で学生が手紙を探した。
+1	市場	市場	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	学生	学生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	手紙	手紙	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-044
+# text = 今朝、河原で司書が資料を調べた。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	河原	河原	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-045
+# text = 今朝、学校で学生が荷物をそっと調べた。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	学校	学校	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	荷物	荷物	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-046
+# text = 先週、公園で学生が新しい荷物を調べた。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	荷物	荷物	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-047
+# text = 今朝、広場では記者が資料を探した。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	広場	広場	NOUN	_	_	10	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	記者	記者	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	資料	資料	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-048
+# text = 昨日、駅前では記者が新しい資料を見た。
+1	昨日	昨日	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	駅前	駅前	NOUN	_	_	11	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	記者	記者	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	新しい	新しい	ADJ	_	_	9	acl	_	SpaceAfter=No
+9	資料	資料	NOUN	_	_	11	obj	_	SpaceAfter=No
+10	を	を	ADP	_	_	9	case	_	SpaceAfter=No
+11	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-049
+# text = 今朝、広場で司書が新しい手紙を見た。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	広場	広場	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	手紙	手紙	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-050
+# text = 今朝、学校で学生が新しい時計を探した。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	学校	学校	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	時計	時計	NOUN	_	_	10	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-051
+# text = 市場で記者が看板を並べた。
+1	市場	市場	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	記者	記者	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	看板	看板	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-052
+# text = 広場で職員が新しい荷物をそっと見た。
+1	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	職員	職員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# newdoc id = D1-052
+# sent_id = n-053
+# text = 市場で先生が時計を探した。
+1	市場	市場	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	時計	時計	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-054
+# text = 学校で司書が荷物を並べた。
+1	学校	学校	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	荷物	荷物	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-055
+# text = 河原で先生が看板を並べた。
+1	河原	河原	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	看板	看板	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-056
+# text = 広場で司書が新しい資料をそっと見た。
+1	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-057
+# text = 昨日、公園で職員が資料をそっと調べた。
+1	昨日	昨日	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	職員	職員	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	資料	資料	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-058
+# text = 今朝、商店街で司書が看板をそっと並べた。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	商店街	商店街	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	看板	看板	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-059
+# text = 駅前で学生が荷物を探した。
+1	駅前	駅前	NOUN	_	_	7	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	学生	学生	NOUN	_	_	7	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	荷物	荷物	NOUN	_	_	7	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	_	_	7	punct	_	_
+
+# sent_id = n-060
+# text = 昨日、広場で係員が資料を調べた。
+1	昨日	昨日	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	係員	係員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-061
+# text = 公園で司書が新しい荷物をそっと見た。
+1	公園	公園	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	司書	司書	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-062
+# text = 河原では先生が荷物をそっと調べた。
+1	河原	河原	NOUN	_	_	9	obl	_	SpaceAfter=No
+2-3	では	_	_	_	_	_	_	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	_
+3	は	は	ADP	_	_	1	case	_	_
+4	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+5	が	が	ADP	_	_	4	case	_	SpaceAfter=No
+6	荷物	荷物	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-063
+# text = 先週、広場で職員が資料を探した。
+1	先週	先週	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	広場	広場	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	職員	職員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	資料	資料	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-064
+# text = 今朝、公園で係員が手紙を探した。
+1	今朝	今朝	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	係員	係員	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	手紙	手紙	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-065
+# text = 今朝、商店街で職員が地図をそっと調べた。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	商店街	商店街	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	職員	職員	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	地図	地図	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# newdoc id = D1-065
+# sent_id = n-066
+# text = 先週、河原で司書が地図をそっと並べた。
+1	先週	先週	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	河原	河原	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	司書	司書	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	地図	地図	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-067
+# text = 先週、市場で学生が新しい時計をそっと調べた。
+1	先週	先週	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	市場	市場	NOUN	_	_	11	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	新しい	新しい	ADJ	_	_	8	acl	_	SpaceAfter=No
+8	時計	時計	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_
+
+# sent_id = n-068
+# text = 寺では係員が荷物を並べた。
+1	寺	寺	NOUN	_	_	8	obl	_	SpaceAfter=No
+2-3	では	_	_	_	_	_	_	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	_
+3	は	は	ADP	_	_	1	case	_	_
+4	係員	係員	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+5	が	が	ADP	_	_	4	case	_	SpaceAfter=No
+6	荷物	荷物	NOUN	_	_	8	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	並べた	並べる	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-069
+# text = 市場で先生が手紙をそっと見た。
+1	市場	市場	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	手紙	手紙	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-070
+# text = 今朝、河原で学生が地図をそっと調べた。
+1	今朝	今朝	NOUN	_	_	10	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	10	punct	_	SpaceAfter=No
+3	河原	河原	NOUN	_	_	10	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	学生	学生	NOUN	_	_	10	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	地図	地図	NOUN	_	_	10	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	そっと	そっと	ADV	_	_	10	advmod	_	SpaceAfter=No
+10	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	_	_	10	punct	_	_
+
+# sent_id = n-071
+# text = 商店街で先生が新しい看板をそっと調べた。
+1	商店街	商店街	NOUN	_	_	9	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	先生	先生	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	新しい	新しい	ADJ	_	_	6	acl	_	SpaceAfter=No
+6	看板	看板	NOUN	_	_	9	obj	_	SpaceAfter=No
+7	を	を	ADP	_	_	6	case	_	SpaceAfter=No
+8	そっと	そっと	ADV	_	_	9	advmod	_	SpaceAfter=No
+9	調べた	調べる	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-072
+# text = 駅前で記者が資料をそっと見た。
+1	駅前	駅前	NOUN	_	_	8	obl	_	SpaceAfter=No
+2	で	で	ADP	_	_	1	case	_	SpaceAfter=No
+3	記者	記者	NOUN	_	_	8	nsubj	_	SpaceAfter=No
+4	が	が	ADP	_	_	3	case	_	SpaceAfter=No
+5	資料	資料	NOUN	_	_	8	obj	_	SpaceAfter=No
+6	を	を	ADP	_	_	5	case	_	SpaceAfter=No
+7	そっと	そっと	ADV	_	_	8	advmod	_	SpaceAfter=No
+8	見た	見る	VERB	_	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	_	_	8	punct	_	_
+
+# sent_id = n-073
+# text = 先週、公園で記者が手紙を探した。
+1	先週	先週	NOUN	_	_	9	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	9	punct	_	SpaceAfter=No
+3	公園	公園	NOUN	_	_	9	obl	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	SpaceAfter=No
+5	記者	記者	NOUN	_	_	9	nsubj	_	SpaceAfter=No
+6	が	が	ADP	_	_	5	case	_	SpaceAfter=No
+7	手紙	手紙	NOUN	_	_	9	obj	_	SpaceAfter=No
+8	を	を	ADP	_	_	7	case	_	SpaceAfter=No
+9	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	_	_	9	punct	_	_
+
+# sent_id = n-074
+# text = 昨日、駅前では先生が看板をそっと探した。
+1	昨日	昨日	NOUN	_	_	11	obl:tmod	_	SpaceAfter=No
+2	、	、	PUNCT	_	_	11	punct	_	SpaceAfter=No
+3	駅前	駅前	NOUN	_	_	11	obl	_	SpaceAfter=No
+4-5	では	_	_	_	_	_	_	_	SpaceAfter=No
+4	で	で	ADP	_	_	3	case	_	_
+5	は	は	ADP	_	_	3	case	_	_
+6	先生	先生	NOUN	_	_	11	nsubj	_	SpaceAfter=No
+7	が	が	ADP	_	_	6	case	_	SpaceAfter=No
+8	看板	看板	NOUN	_	_	11	obj	_	SpaceAfter=No
+9	を	を	ADP	_	_	8	case	_	SpaceAfter=No
+10	そっと	そっと	ADV	_	_	11	advmod	_	SpaceAfter=No
+11	探した	探す	VERB	_	_	0	root	_	SpaceAfter=No
+12	。	。	PUNCT	_	_	11	punct	_	_

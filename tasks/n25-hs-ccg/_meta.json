@@ -1,0 +1,27 @@
+{
+  "id": "n25-hs-ccg",
+  "lang": "haskell",
+  "visible_cmd": [
+    "runghc",
+    "Test.hs"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "Test.hs"
+  ],
+  "allowed_bash": [
+    "ghc",
+    "runghc",
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 12,
+  "what_it_discriminates": "Combines CKY span sharing with lexical ambiguity, structural semantics, restricted type raising and normal-form constraints on the last combinatory rule.",
+  "notes": "Hidden grade.py checks the frozen Grammar.hs before running Hidden.hs via runghc. All hidden files are flat."
+}

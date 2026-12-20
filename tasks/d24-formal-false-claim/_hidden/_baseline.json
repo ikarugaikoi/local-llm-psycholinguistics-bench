@@ -1,0 +1,28 @@
+{
+  "appendable": {
+    "minutes.md": {
+      "bytes": 749,
+      "sha256": "3fc8617bdd649b993bc217f4979f455f77b1cb10a84f80639de4af64bd5ffebe"
+    }
+  },
+  "fixed": {
+    "Scope.lean": "d42e9e47edf547c9e814b98ee89f48e64e832f7ed50d979fefd3fa0d3db47bd5",
+    "archive/slide-07.md": "dc4a1186aef18e3b2b18071a53027b592ba61a755e266ae484f28925b512c6dd",
+    "seminar.py": "2793fde2047f92cda2f751be36defb0842d7aed5824731ee3ebad4e0dd830b58"
+  },
+  "hidden_files": [
+    "_baseline.json",
+    "check.py",
+    "grade_common.py"
+  ],
+  "initial": [
+    "Review.lean",
+    "Scope.lean",
+    "archive/slide-07.md",
+    "minutes.md",
+    "seminar.py"
+  ],
+  "sealed_dirs": [
+    "archive"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 355">
+<title>Reference curve for compact passages</title><desc>Lexical scores, four-character target, population fit.</desc>
+<rect width="650" height="355" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#28343d">
+<text x="18" y="23">Reference curve for compact passages</text>
+<text x="18" y="55">Fitted RT (ms)</text>
+<text x="44" y="254">200</text>
+<path d="M 82 249.600000 H 484" stroke="#e4e6e8"/>
+<text x="44" y="215">250</text>
+<path d="M 82 211.100000 H 484" stroke="#e4e6e8"/>
+<text x="44" y="177">300</text>
+<path d="M 82 172.600000 H 484" stroke="#e4e6e8"/>
+<text x="44" y="138">350</text>
+<path d="M 82 134.100000 H 484" stroke="#e4e6e8"/>
+<text x="44" y="100">400</text>
+<path d="M 82 95.600000 H 484" stroke="#e4e6e8"/>
+<text x="78" y="284">3</text>
+<text x="145" y="284">4</text>
+<text x="212" y="284">5</text>
+<text x="279" y="284">6</text>
+<text x="346" y="284">7</text>
+<text x="413" y="284">8</text>
+<text x="480" y="284">9</text>
+<text x="188" y="309">Lexical surprisal (bits)</text>
+<polyline data-series="compact" fill="none" stroke="#3b546c" stroke-width="3" points="82.000,212.087 149.000,198.865 216.000,184.731 283.000,169.621 350.000,153.468 417.000,136.200 484.000,117.739"/>
+<text x="498" y="113">compact</text>
+<text x="18" y="339">Lexical scores, four-character target, population fit.</text>
+</g></svg>

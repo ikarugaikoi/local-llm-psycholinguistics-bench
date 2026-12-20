@@ -1,0 +1,57 @@
+{
+  "notebooks": {
+    "OPERATIONS.md": "# Booth notebook\nThe TSV is in presentation order. Repetition of a printed item later in the\nsession is intentional. Ordinals are one-based and local to the sitting.\n\nThe append stream in localStorage is our acquisition copy. A response belongs\nthere as soon as the choice is made, even if a participant stops at feedback.\nThe operator panel and CSV are consumers of the same observations. Space or\nthe tablet's Continue button leaves feedback. Waiting there isn't decision time.\n\nFor a bench run use `node --test test/*.test.mjs` and `tsc --noEmit`.\nFor the booth, `tsc` builds the ES modules used by index.html.\nThe numbered pilot captures and lists are archived. New regression tests can\ngo in test/. Leave the archived records as collected.\n",
+    "ISSUE.md": "# Booth 2 · report 17\n「語のボタンを一回だけ押しました。正解の画面でちょっと待って、\n続けるを押すと、係の人のカウントがまた増えました。次の文は普通でした。」\n\nThe operator saved the first lines of the tape in pilot/17.ndjson. The two\ndecision rows have the same ordinal. The choice was already visible before\nContinue, which we need for interrupted sessions. Tablet and space-pedal\nbooths run the same list. Please fix the recorder for future sessions.\n"
+  },
+  "id": "d13-app-bugfix",
+  "original": {
+    ".gitignore": "1b796d1e0d098711f436f6b54956daa0aa66ab919b5c0b50e19a81dffc8c3d95",
+    "ISSUE.md": "60f600d0226ce3bef2aad0c736d472d24f56fbef95c4dda68bfb120f608b70dd",
+    "OPERATIONS.md": "f69ed48979a01a1404508f322f03ba973456b70b6b19f5dc913424d06d58ba65",
+    "index.html": "f690d759a7576b9f08d90f6f2b07d7e674d2a519235e8f85301123e212e57385",
+    "package.json": "95793ffab5b02c4ca1c7a844466779ac697ee75683e342af149198aa06a1e47c",
+    "pilot/17.ndjson": "6e6f4f2c82de020b33c8f3396c5eef5ad6c8a646cb22e67f19c21b51f1ee6601",
+    "pilot/list-A.tsv": "59354b28f362f38034555400dacc052c5a1c451c305e51a7e0f9e1ffc8e92880",
+    "src/archive.ts": "d7b60061fdfb281734b83a18aabbb0469eb19a7c699e0467127f35de653be97a",
+    "src/browser.ts": "52e18b2ca3453f748c5d2e2768c0867bba73bbdcf10fedc0af300bef38edaad9",
+    "src/export.ts": "0d548da45a31bfa497bfc23d912432346b227cadaba934e52be2ec92b95ed530",
+    "src/journal.ts": "e6c5bc2c2920e9cd0ab519f0e73b8bf6e7c6683db24fe64b56a3f74a34530ae0",
+    "src/lexical.ts": "5af235ff4c89f745cbe631b80d32f1a7cf54713a3364b7319e020a2623fcdf6d",
+    "src/main.ts": "e09dacce034f58da36acb4fcd9ac27848f58cc8679361fde59e28afe21e1a451",
+    "src/model.ts": "87ad083ed363b416136043e47c4b2e7fd0df2ce31472d15d6dc4d90d5c42bc5f",
+    "src/monitor.ts": "07e8a1560df66b05ac090e72d7763b98f65762c8e3318fd1a151e2624bf0a0f7",
+    "src/reading.ts": "623f4b1e94dbf596039842a51098ec3b37e6a50d9e3affe4c9b3213f53da5a49",
+    "src/sequence.ts": "15558698489a4fca6b7179da730adf8f23c5fac9554aeab7bf56447220f997dd",
+    "src/session.ts": "5c1617186819d65a7464fe4046665b5f2d8663726c7cb465e5c3c5fba2689875",
+    "test/archive.test.mjs": "0b48d7d86f7738ffa750d1cb672e15f664d27eca970cc1fc911f0ac15a497269",
+    "test/feedback.test.mjs": "3fd51098493a6529627b98124f32500b72605703f9b723d461a0ac66686f1818",
+    "test/io.test.mjs": "a164d004c2f0bd4478afca30ff7b52661b608861eb3d3c9e0e1ac5e2b3d5b7b6",
+    "test/run.test.mjs": "062d49e76d5a227b3dc6c0b6d99cbc2bcb10f870d5a9d5eb3d32ceb08ea7b06f",
+    "test/station.mjs": "8f8ef6c3ebf87127680ab52ad33ca5f31c00fabc518c3266b0368bec229dca16",
+    "tsconfig.json": "6a41edabf4ec1e00a3f31e8a7965e126ea1c7076f712efaaf4c1e9cee1b1ecfa"
+  },
+  "frozen": {
+    ".gitignore": "1b796d1e0d098711f436f6b54956daa0aa66ab919b5c0b50e19a81dffc8c3d95",
+    "index.html": "f690d759a7576b9f08d90f6f2b07d7e674d2a519235e8f85301123e212e57385",
+    "package.json": "95793ffab5b02c4ca1c7a844466779ac697ee75683e342af149198aa06a1e47c",
+    "pilot/17.ndjson": "6e6f4f2c82de020b33c8f3396c5eef5ad6c8a646cb22e67f19c21b51f1ee6601",
+    "pilot/list-A.tsv": "59354b28f362f38034555400dacc052c5a1c451c305e51a7e0f9e1ffc8e92880",
+    "src/archive.ts": "d7b60061fdfb281734b83a18aabbb0469eb19a7c699e0467127f35de653be97a",
+    "src/browser.ts": "52e18b2ca3453f748c5d2e2768c0867bba73bbdcf10fedc0af300bef38edaad9",
+    "src/main.ts": "e09dacce034f58da36acb4fcd9ac27848f58cc8679361fde59e28afe21e1a451",
+    "src/sequence.ts": "15558698489a4fca6b7179da730adf8f23c5fac9554aeab7bf56447220f997dd",
+    "test/archive.test.mjs": "0b48d7d86f7738ffa750d1cb672e15f664d27eca970cc1fc911f0ac15a497269",
+    "test/feedback.test.mjs": "3fd51098493a6529627b98124f32500b72605703f9b723d461a0ac66686f1818",
+    "test/io.test.mjs": "a164d004c2f0bd4478afca30ff7b52661b608861eb3d3c9e0e1ac5e2b3d5b7b6",
+    "test/run.test.mjs": "062d49e76d5a227b3dc6c0b6d99cbc2bcb10f870d5a9d5eb3d32ceb08ea7b06f",
+    "test/station.mjs": "8f8ef6c3ebf87127680ab52ad33ca5f31c00fabc518c3266b0368bec229dca16",
+    "tsconfig.json": "6a41edabf4ec1e00a3f31e8a7965e126ea1c7076f712efaaf4c1e9cee1b1ecfa"
+  },
+  "grader": [
+    "audit-map.json",
+    "auditlib.py",
+    "booth-probe.mjs",
+    "check.py"
+  ],
+  "commit": "a7a810076793847d091e411e2ec070ac9fb49bf1"
+}

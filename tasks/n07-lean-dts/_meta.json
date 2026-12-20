@@ -1,0 +1,26 @@
+{
+  "id": "n07-lean-dts",
+  "lang": "lean",
+  "visible_cmd": [
+    "python3",
+    "visible.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "visible.py"
+  ],
+  "allowed_bash": [
+    "lean",
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "prove",
+  "difficulty": "very-hard",
+  "est_minutes_strong_agent": 14,
+  "what_it_discriminates": "Requires a dependent checker that is executable on open packages and functions and a kernel-checked soundness proof. Rejecting legal terms can preserve soundness while losing projected witnesses or fresh binders.",
+  "notes": "The dependent family ranges over entities. Runtime checks cover acceptance as well as the required soundness proof. Put ~/.elan/bin on the agent PATH for direct Lean use. The Python graders also locate the elan shim when it is absent from PATH."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "n24-r-permtest",
+  "lang": "r",
+  "visible_cmd": [
+    "Rscript",
+    "test_perm.R"
+  ],
+  "hidden_cmd": [
+    "Rscript",
+    "test_hidden.R"
+  ],
+  "visible_test_files": [
+    "test_perm.R"
+  ],
+  "allowed_bash": [
+    "Rscript",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 8,
+  "what_it_discriminates": "Preserves within-subject exchangeability and joint endpoint permutations with unequal trial counts, missing endpoints, RNG replay and multiple-testing correction.",
+  "notes": "The batch rates this medium-hard. The metadata uses hard, the nearest upper level in the brief's enum. Base R only."
+}

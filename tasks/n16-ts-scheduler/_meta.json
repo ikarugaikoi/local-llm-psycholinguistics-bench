@@ -1,0 +1,26 @@
+{
+  "id": "n16-ts-scheduler",
+  "lang": "typescript",
+  "visible_cmd": [
+    "node",
+    "visible.mjs"
+  ],
+  "hidden_cmd": [
+    "node",
+    "hidden.mjs"
+  ],
+  "visible_test_files": [
+    "visible.mjs"
+  ],
+  "allowed_bash": [
+    "node",
+    "tsc",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 11,
+  "what_it_discriminates": "Tests how an asynchronous dispatcher handles retry eligibility, original priority ties, live cancellation and late promise settlements on a deterministic clock.",
+  "notes": "The Node runner uses an injected integer clock. No real deadlines or npm dependencies."
+}

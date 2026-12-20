@@ -1,0 +1,25 @@
+{
+  "id": "n08-py-multibug",
+  "lang": "python",
+  "visible_cmd": [
+    "python3",
+    "test_slips.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "test_hidden.py"
+  ],
+  "visible_test_files": [
+    "test_slips.py"
+  ],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "fix",
+  "difficulty": "very-hard",
+  "est_minutes_strong_agent": 13,
+  "what_it_discriminates": "Diagnoses cross-module transcript defects involving verbatim text, Unicode source spans, greedy matches, overlapping concordance windows and document-balanced shares.",
+  "notes": "The complete package lives in slipindex/. Copy each selected solution overlay recursively."
+}

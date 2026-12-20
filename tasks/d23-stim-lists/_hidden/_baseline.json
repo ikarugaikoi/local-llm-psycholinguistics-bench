@@ -1,0 +1,31 @@
+{
+  "appendable": {
+    "labbook.md": {
+      "bytes": 1052,
+      "sha256": "283fe126b7cc55a04208aa865f9fe4f6cd90537afebd054d261b8cfa0b9fc89b"
+    }
+  },
+  "fixed": {
+    "archive/booth-reservations.tsv": "c5ebab58c12870252e0a3d5ce0239dfd3471fa676bca6c8ac61b056e2b9428b0",
+    "archive/list-A-autumn.tsv": "0c3e8be6294321561edfb03f8c52d8b4b7a1bedcb8bda7c4d7393eb9541d4f80",
+    "sheets/critical.tsv": "cb6350fb88b3dae4d44f86183fcdd05279e1eb43628dc3d4cab6ff0d652ab46f",
+    "sheets/fillers.tsv": "1be302335f8778cd3b7aaf94eb53c41e80601d744a6178921aa3ee6103120ce4"
+  },
+  "hidden_files": [
+    "_baseline.json",
+    "check.py",
+    "grade_common.py"
+  ],
+  "initial": [
+    "archive/booth-reservations.tsv",
+    "archive/list-A-autumn.tsv",
+    "labbook.md",
+    "make_lists.py",
+    "sheets/critical.tsv",
+    "sheets/fillers.tsv"
+  ],
+  "sealed_dirs": [
+    "sheets",
+    "archive"
+  ]
+}

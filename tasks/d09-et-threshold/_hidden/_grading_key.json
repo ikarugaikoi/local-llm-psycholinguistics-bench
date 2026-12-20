@@ -1,0 +1,37 @@
+{
+  "locked": {
+    "correspondence/wave1_signed_counts.tsv": "5948fa2a7e4e8a621bdaf327165ce62c055fc29fae5d055c8529312ff51138bb",
+    "raw/E01_events.tsv": "180b1e237949d22159583c98767b8b876b245715df32dd7163eccb0545b7830b",
+    "raw/E02_events.tsv": "5f100ad21b40179d20b1ff8d67e55feefea63cf88432867c661395ae6ce06e2c",
+    "raw/E03_events.tsv": "d14661517bb89e69d05d256e4fcfe574430c703f33224dc3f51e61a185957ee6",
+    "raw/E04_events.tsv": "ec215ca9338969bde0b827f56022b18bc1c575c33e794600974edce222d48727",
+    "raw/E05_events.tsv": "dc554cef75ce570a67849c6d000204d18c849612266921b2a485dce06914ae1f",
+    "raw/E06_events.tsv": "50b3cfdbe0a9c07e0cd6b1937f9dba583e15f4f00bb334b3fd801df60c5cd89a",
+    "raw/E07_events.tsv": "b954fcbf67aa3aa2612ad394a61b3041f0b9afaf86c4738142f1e3623a222a2b",
+    "raw/E08_events.tsv": "0817b968bb87cd7405f1fb00e97c6263cac4359fd04475576547f15b6512bd99",
+    "raw/E09_events.tsv": "2258bca79b16a4d047b5a864a120a936607a9bf48d08541ec56eee3fc8c970a8",
+    "raw/E10_events.tsv": "be1741f9b2d7c57710fddac3c2b56ba2c58f828321965dfdac47e66bcec99fc2",
+    "raw/E11_events.tsv": "9a19ed031eb4f83e30525cac0038a5a8b91739d489623c77742eaf73ca347cca",
+    "raw/E12_events.tsv": "cbeb0702af5bdac85d182296281ab0e4b96e1de45282178c22aead57a5a08945",
+    "raw/E13_events.tsv": "e042e8f79ca736f0dbe74346fddfb4180b361887c207cdb8c8dfa15bfbb6ca4e",
+    "raw/E14_events.tsv": "f793d56f24cbfd1444ff2a8984976e941f69d138d5e0d3761dbf6e850ebcf531",
+    "scripts/preprocess.py": "dff65ccdbbda80c89493640534a426d0aca4bd2ebe8f04a3c65474a1aadbfd85",
+    "study/handoff.md": "322a3059b462b4bb303596b288b0461af11b744d9fc246add0ab8e6663ced16d"
+  },
+  "sealed_dirs": [
+    "raw",
+    "correspondence",
+    "scripts"
+  ],
+  "note_lines": [
+    "# 比喩判断 · 预处理记录",
+    "当前分析只含主实验的有效 fixation。",
+    "时长筛选（< 60 ms）排除 140/2171（6.45%）。",
+    "# 交接 · 比喩判断",
+    "原始导出和 scripts/preprocess.py 都是共享管线的归档副本，按字节保留。研究自己的参数在 study/settings.json。",
+    "从本目录运行 python3 scripts/preprocess.py，会同时重建 derived/ 的两个 TSV。",
+    "组会的排除比例只问时长筛选这一步。分子是 short，分母是进入这一步的所有主实验有效 fixation。",
+    "先跨被试和条件合计计数，再算百分比，保留两位小数。等于下限的 fixation 留下。",
+    "外部发来的质控快照在 correspondence/，下次组会另行核对。"
+  ]
+}

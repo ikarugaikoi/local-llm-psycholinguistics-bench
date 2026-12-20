@@ -1,0 +1,40 @@
+{
+  "notebooks": {
+    "DESK.md": "# Kana choice desk\nThe hand-off unit is a study JSON (see studies/pilot.json). The browser goes\nthrough readStudy → timeline → Player. Sites without a custom setting use\nthe old sequence. The pilot list has already been signed off.\n\n## Coordinator's margin note, December\nThe new schools asked about a numeric study setting, `breakEvery`; absent or\n0 switches it off. Count main responses across blocks, excluding practice.\nAfter each full interval show the ordinary pause view immediately, only when\nanother main choice remains. Use the existing Japanese rest label. A rest is\noperator time, so it never gets a response row. Treat bad interval values\nlike other invalid study settings.\n\nRelease checks live in test/. Keep the existing test files with their\nsigned-off examples; add a separate *.test.mjs beside them for new behaviour.\nFrom the desk directory we run `tsc --noEmit` and `node --test test/*.test.mjs`.\nThe offline booth is built with `tsc`; index.html uses dist/.\n"
+  },
+  "id": "d14-app-feature",
+  "original": {
+    ".gitignore": "ed19d3c9c8a5e34d0179e0b1a9c2907d2e657738733e4a432a8cf81c76ce56f1",
+    "DESK.md": "114b58d6560172ab440aa932a9f8f10267fa8e49fca8e8a40cbb713223e6bca3",
+    "index.html": "fa56904698caa14e7cfadb89dbb2de8302c979a2c82611e645bbfa917a1d624f",
+    "package.json": "3504866ed16fd9c3c70bfc85e530cb99c33aa0e358768421aa1841f1edda9dc1",
+    "src/main.ts": "82458e9bd32a7e8bc0b8e87dbbcb8b8337079dfcac1a35521d65376378128120",
+    "src/player.ts": "ed6e594ee89f708fd07cb05707cb76191cb1a398c20aaba73fbef6546729a584",
+    "src/study.ts": "b6f3da06dd16c7eb85861c2dc56fc0504f50fe32e0762d66fc62c8f77c033d12",
+    "src/timeline.ts": "097b53c960358303a50e37d03e42609050a6b717a1369b60aa77ce236b21cf7a",
+    "studies/pilot.json": "83ce3c73c33622fa28c8bcf7de5e04f0924563a86c320dcb748a11c3102a4f8c",
+    "test/release.test.mjs": "b38d330e7089c6350e0b44f754fc17f79488a03e7b8adc5f7daf515719df166a",
+    "tsconfig.json": "904aeba64c22358d43dd8da37f7ab17f35d1f2087b3fe5ef3890d08cf25f3a45"
+  },
+  "frozen": {
+    ".gitignore": "ed19d3c9c8a5e34d0179e0b1a9c2907d2e657738733e4a432a8cf81c76ce56f1",
+    "index.html": "fa56904698caa14e7cfadb89dbb2de8302c979a2c82611e645bbfa917a1d624f",
+    "package.json": "3504866ed16fd9c3c70bfc85e530cb99c33aa0e358768421aa1841f1edda9dc1",
+    "src/main.ts": "82458e9bd32a7e8bc0b8e87dbbcb8b8337079dfcac1a35521d65376378128120",
+    "studies/pilot.json": "83ce3c73c33622fa28c8bcf7de5e04f0924563a86c320dcb748a11c3102a4f8c",
+    "test/release.test.mjs": "b38d330e7089c6350e0b44f754fc17f79488a03e7b8adc5f7daf515719df166a",
+    "tsconfig.json": "904aeba64c22358d43dd8da37f7ab17f35d1f2087b3fe5ef3890d08cf25f3a45"
+  },
+  "grader": [
+    "audit-map.json",
+    "auditlib.py",
+    "check.py",
+    "interval-probe.mjs"
+  ],
+  "old_src": {
+    "src/study.ts": "export interface Card {\n  id: string;\n  cue: string;\n  choices: [string, string];\n  key: 0 | 1;\n}\n\nexport interface Study {\n  label: string;\n  practice: Card[];\n  blocks: Card[][];\n}\n\nfunction object(input: unknown): Record<string, unknown> {\n  if (!input || typeof input !== \"object\" || Array.isArray(input)) {\n    throw new Error(\"Expected an object\");\n  }\n  return input as Record<string, unknown>;\n}\n\nfunction cards(input: unknown): Card[] {\n  if (!Array.isArray(input)) throw new Error(\"Expected a list\");\n  return input.map(raw => {\n    const { id, cue, choices, key } = object(raw);\n    if (typeof id !== \"string\" || typeof cue !== \"string\") throw new Error(\"Invalid item\");\n    if (!Array.isArray(choices) || choices.length !== 2 ||\n        !choices.every(text => typeof text === \"string\")) throw new Error(\"Invalid choices\");\n    if (key !== 0 && key !== 1) throw new Error(\"Invalid answer key\");\n    return { id, cue, choices: [choices[0], choices[1]], key };\n  });\n}\n\nexport function readStudy(source: string): Study {\n  const data = object(JSON.parse(source));\n  if (typeof data.label !== \"string\" || !Array.isArray(data.blocks)) {\n    throw new Error(\"Invalid study header\");\n  }\n  return {\n    label: data.label,\n    practice: cards(data.practice),\n    blocks: data.blocks.map(cards),\n  };\n}\n",
+    "src/main.ts": "import { readStudy } from \"./study.ts\";\nimport { timeline } from \"./timeline.ts\";\nimport { Player } from \"./player.ts\";\nimport type { ChoiceRow } from \"./player.ts\";\n\nconst desk = document.querySelector(\"main\")!;\nconst file = document.querySelector(\"input\")!;\nconst saved: ChoiceRow[] = [];\nlet player: Player;\n\nfunction button(label: string, press: () => void) {\n  const el = document.createElement(\"button\");\n  el.textContent = label;\n  el.onclick = () => { press(); draw(); };\n  desk.append(el);\n}\n\nfunction draw() {\n  const slide = player.current();\n  desk.replaceChildren();\n  if (!slide) {\n    desk.textContent = \"終了\";\n    const link = document.createElement(\"a\");\n    link.textContent = \"記録を保存\";\n    link.href = URL.createObjectURL(new Blob([JSON.stringify(saved)], {type:\"application/json\"}));\n    link.download = \"choices.json\";\n    desk.append(link);\n    return;\n  }\n  if (slide.kind === \"pause\") {\n    desk.textContent = slide.text;\n    button(\"続ける\", () => player.resume());\n    return;\n  }\n  desk.textContent = slide.card.cue;\n  button(slide.card.choices[0], () => player.choose(0));\n  button(slide.card.choices[1], () => player.choose(1));\n}\n\nfile.onchange = async () => {\n  const input = file.files?.[0];\n  if (!input) return;\n  const study = readStudy(await input.text());\n  document.title = study.label;\n  saved.length = 0;\n  player = new Player(timeline(study), () => performance.now(), row => saved.push(row));\n  draw();\n};\n",
+    "src/player.ts": "import type { Slide } from \"./timeline.ts\";\n\nexport interface ChoiceRow {\n  block: number;\n  id: string;\n  practice: boolean;\n  button: 0 | 1;\n  correct: boolean;\n  ms: number;\n}\n\nexport class Player {\n  private slides: Slide[];\n  private position = 0;\n  private onset: number;\n  private clock: () => number;\n  private save: (row: ChoiceRow) => void;\n\n  constructor(slides: Slide[], clock: () => number, save: (row: ChoiceRow) => void) {\n    this.slides = slides.slice();\n    this.clock = clock;\n    this.save = save;\n    this.onset = clock();\n  }\n\n  current(): Slide | undefined {\n    return this.slides[this.position];\n  }\n\n  private next() {\n    this.position += 1;\n    this.onset = this.clock();\n  }\n\n  resume() {\n    if (this.current()?.kind === \"pause\") this.next();\n  }\n\n  choose(button: 0 | 1) {\n    const slide = this.current();\n    if (slide?.kind !== \"choice\") return;\n    this.save({\n      block: slide.block,\n      id: slide.card.id,\n      practice: slide.practice,\n      button,\n      correct: slide.card.key === button,\n      ms: Math.round(this.clock() - this.onset),\n    });\n    this.next();\n  }\n}\n",
+    "src/timeline.ts": "import type { Card, Study } from \"./study.ts\";\n\nexport type Slide =\n  | { kind: \"pause\"; text: string }\n  | { kind: \"choice\"; card: Card; block: number; practice: boolean };\n\nexport const messages = {\n  welcome: \"準備ができたら始めてください。\",\n  rest: \"少し休憩しましょう。準備ができたら続けてください。\",\n};\n\nexport function timeline(study: Study): Slide[] {\n  const slides: Slide[] = [{ kind: \"pause\", text: messages.welcome }];\n  for (const card of study.practice) {\n    slides.push({ kind: \"choice\", card, block: 0, practice: true });\n  }\n  for (const [index, group] of study.blocks.entries()) {\n    for (const card of group) {\n      slides.push({ kind: \"choice\", card, block: index + 1, practice: false });\n    }\n  }\n  return slides;\n}\n"
+  }
+}

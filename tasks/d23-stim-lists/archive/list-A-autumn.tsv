@@ -1,0 +1,6 @@
+trial	kind	item	condition	sentence	question	answer
+1	filler	OF8	filler	犬が庭で寝た。	犬は寝たか。	Y
+2	critical	O11	short_hira	朝、店長はすでに出た。	店長は残ったか。	N
+3	filler	OF2	filler	猫が来た。	猫が来たか。	Y
+4	critical	O12	long_kanji	学校が休みの朝、祖母は既に戻った。	祖母は出発したか。	N
+5	filler	OF7	filler	庭に鳥がいた。	鳥は庭にいたか。	Y

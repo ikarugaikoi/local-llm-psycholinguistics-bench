@@ -1,0 +1,13 @@
+{
+  "id": "n31-lean-lemmas",
+  "lang": "lean",
+  "visible_cmd": ["python3", "test_trace.py"],
+  "hidden_cmd": ["python3", "test_hidden.py"],
+  "visible_test_files": ["test_trace.py"],
+  "allowed_bash": ["lean", "python3", "ls", "cat"],
+  "kind": "prove",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 12,
+  "what_it_discriminates": "Twelve proofs connect relative span widths, absolute endpoints, optional lookups and packet boundaries. The harder results require moving origins or positions in the induction hypothesis, deriving intermediate list identities, and following length-decreasing recursion on a dropped suffix.",
+  "notes": "Copy every hidden file into the run directory, including the pristine test_trace.py shared by both checks. The Python runner selects Lean 4.36.0 through elan, trying ~/.elan/bin/lean if lean is absent from PATH. Add ~/.elan/bin to the agent PATH for direct lean commands on this host."
+}

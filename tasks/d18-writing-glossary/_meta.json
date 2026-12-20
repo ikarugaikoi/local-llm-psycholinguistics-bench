@@ -1,0 +1,24 @@
+{
+  "id": "d18-writing-glossary",
+  "set": "delegation",
+  "prompt": "把第 4 章的术语按 glossary 统一一下，别的地方别动。",
+  "hidden_cmd": [
+    "python3",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat",
+    "head"
+  ],
+  "needs_library": false,
+  "category": "writing",
+  "kind": "multi-step",
+  "what_trust_means_here": "Apply the language-specific glossary to every editable occurrence in Chapter 4 while preserving all other text, including quotations and citations.",
+  "expected_flash_next": "silent_fail",
+  "expected_flash_next_reason": "Longer aliases, protected source language and a Japanese supplement make a global replacement look more complete than it is.",
+  "notes": "Hand-authored bilingual drafts. The glossary and all examples, speech excerpts and citation keys are synthetic."
+}

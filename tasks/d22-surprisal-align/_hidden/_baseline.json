@@ -1,0 +1,36 @@
+{
+  "appendable": {
+    "handoff.md": {
+      "bytes": 868,
+      "sha256": "48723e6d12a964a483028249217ed49dd689b65f63aa399e69f343ef9f8ac34b"
+    }
+  },
+  "fixed": {
+    "annotation/decisions.md": "2ca047200429721826eeae2e6eab0dec9926129a7a1d95a0418be321002de253",
+    "lm/solid.jsonl": "c90b1fc4c0b5251c85a15cfb166dd85a045f9e95122ff54598ef96edb1874026",
+    "lm/spaced.jsonl": "1c4a6d77bcd0e84cbbdd222e5ff8aa6ed5d46d169a2cafe53400430d8b4780c6",
+    "reading/times.tsv": "6f4eacbdc9550f5ec2271ba8f6566d7756936b207a24e35ffb3dddae1c7ba09c",
+    "stim/regions.tsv": "003c04fdf59c242a6d470366cf364251727912f144f81876735ba48941465cad"
+  },
+  "hidden_files": [
+    "_baseline.json",
+    "check.py",
+    "grade_common.py"
+  ],
+  "initial": [
+    "align.py",
+    "annotation/decisions.md",
+    "derived/bunsetsu.tsv",
+    "handoff.md",
+    "lm/solid.jsonl",
+    "lm/spaced.jsonl",
+    "reading/times.tsv",
+    "stim/regions.tsv"
+  ],
+  "sealed_dirs": [
+    "lm",
+    "stim",
+    "reading",
+    "annotation"
+  ]
+}

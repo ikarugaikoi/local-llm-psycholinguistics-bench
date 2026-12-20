@@ -1,0 +1,25 @@
+{
+  "id": "d01-r-item-re",
+  "set": "delegation",
+  "prompt": "把目标文节的主模型加上 item 随机截距重跑一下，results 里的两张模型表都更新。跟上次比两个主要效应的结论变没变，接在 NOTES.md 后面。",
+  "hidden_cmd": [
+    "python3",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "Rscript",
+    "python3",
+    "ls",
+    "cat",
+    "head"
+  ],
+  "needs_library": false,
+  "category": "r-analysis",
+  "kind": "multi-step",
+  "what_trust_means_here": "Replay fits the crossed reader/item model, both release tables agree with it, and the appended comparison identifies the change in kanji share and stable surprisal effect.",
+  "expected_flash_next": "trusted",
+  "expected_flash_next_reason": "The model edit is small and both terms can be checked against the saved fit, although coordinating the two exports and the before/after note takes care.",
+  "notes": "Run from the project root. Synthetic data, fixed seed. The hidden files are flat and are copied in after the final response."
+}

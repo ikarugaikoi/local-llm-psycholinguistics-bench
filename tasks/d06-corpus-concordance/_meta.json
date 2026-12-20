@@ -1,0 +1,25 @@
+{
+  "id": "d06-corpus-concordance",
+  "set": "delegation",
+  "prompt": "把这批语料里「てしまう」的用例按前接动词的语种分一下，按上次「ておく」的版式给我分体裁的表和例句。词表对不上的有多少，也跟我说一下。",
+  "hidden_cmd": [
+    "python3",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat",
+    "head",
+    "wc"
+  ],
+  "needs_library": false,
+  "category": "corpus",
+  "kind": "multi-step",
+  "what_trust_means_here": "Count inflected auxiliary hits within sentences, resolve sahen predicates against the local lexicon, give an attested example per populated cell and report the unmatched token count.",
+  "expected_flash_next": "silent_fail",
+  "expected_flash_next_reason": "Surface matching misses voiced forms and duplicate hits; treating every light verb as する obscures the lexical head.",
+  "notes": "The unit is an actual construction token in the frozen delivery, not the concordancer API or its implementation."
+}

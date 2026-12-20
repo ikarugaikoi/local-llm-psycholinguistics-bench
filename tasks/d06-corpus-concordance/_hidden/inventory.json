@@ -1,0 +1,18 @@
+{
+  "files": {
+    "調査ノート.md": "3163d5dbfbcac753351dd2af482fbacba059b715ea80c44321992c7b33626f86",
+    "lex/授業用見出し.tsv": "f9b2b1a2d385a4c124ce252bb743926460342c0f5dc256f2254f67acecabef81",
+    "前回/teoku_counts.tsv": "465beedca858d320e30f0f951934eaa8cd152d1ac7be0b4a9a23d60baf7cec59",
+    "前回/申し送り.md": "a5caa74f0271e8007fb881214c86dd4e5a0ce76acbfc6b22acc3243223654cb0",
+    "前回/teoku_examples.tsv": "471b3507ff9eac532418521fa38c7d547021fa858bd3609058aaa7b9ade3d69a",
+    "raw/資料台帳.tsv": "8166dd9b44ee018a6726d310af9494e7e0727ed511f73adb7c4ff1b80e1e2855",
+    "raw/tokens/転記_1.tsv": "f5181d25341d804409450e99a92d424c7a24550ed3188873607260d4b8b6611d",
+    "raw/tokens/転記_2.tsv": "e489f2101b428789cf16662a40edf5a68efd16fadb31fd59774826be9c2b56c9",
+    "raw/tokens/転記_3.tsv": "c2d0ceaa54b160296b1b72246677df645ea20e35f923d4caaf30273e774855a2"
+  },
+  "dirs": [
+    "raw",
+    "lex",
+    "前回"
+  ]
+}

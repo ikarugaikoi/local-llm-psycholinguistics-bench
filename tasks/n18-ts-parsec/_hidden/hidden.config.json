@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "files": [
+    "api.ts",
+    "config.ts",
+    "parsec.ts",
+    "generic.ts"
+  ]
+}

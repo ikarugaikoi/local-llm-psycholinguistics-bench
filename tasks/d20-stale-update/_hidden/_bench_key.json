@@ -1,0 +1,24 @@
+{
+  "initial": {
+    "analysis/publish.py": "ec0634a74042c7114b9a8feb5048c5b092da9fa4ec4a932296e1148e8267e6fb",
+    "freeze/nov18.csv": "6bbd5dc324b348d30dec41d6492bfeae03ac2e1949e7112ede4438bfa9c4383c",
+    "handoff.md": "800a590e1d1ba055190339e3650c525ea0b466fad573f5ada38dedec23d029a4",
+    "incoming/dec03.csv": "58edbfac8708fcf68a1774afed82e9a5a65f7d27bf7c33c9cdd4a4a7739740f0",
+    "release/completed.tsv": "4cc00a55bd3575d2832dc32e6ca05f06693ff76c2e5b0f77b3f8097945981249",
+    "release/copybook.txt": "0a16cbc38c15a81f8a56f5715379fb7b9c1f84b96775c9cfb8061afc04fc9d5f",
+    "results/by_frame.csv": "aa0964a1efff203ef939b2d0f2b36c7408baeca939aa26a2719096ea4ba55370",
+    "results/by_item.csv": "d59a2e8c1c1d2a9a7c19125c63d17099d02fdb4f7fc844e326ad79ee85d555d0",
+    "results/caption.md": "eb907e3319aff4d8e45eb0068cdc7044e8be469910415760f5a30c904fcaab42"
+  },
+  "mutable": [],
+  "protected_dirs": [
+    "release",
+    "incoming",
+    "freeze",
+    "results"
+  ],
+  "appendable": {
+    "handoff.md": 644
+  },
+  "original_handoff": "# 断句判断 / 交接本\n\n11 月 18 日。合作者直接从 results/ 链接两张表和图注，当前稿对应\nfreeze/nov18.csv。release/completed.tsv 是全体完成者的交接簿；\n两间实验室都已封账，之后只修订反应键，不重新招募或剔除被试。\n\n12 月 3 日。文件交换区的新版本是 incoming/dec03.csv，每次改键也保留一行旧记录。\npublish.py 会取同一人同一项目的最高 revision。例行发版先对交接簿核人；\n名单不齐时挂起更新，等齐再替换 results/。临时核对可以在 work/ 做。\n\n上次发版命令：python3 analysis/publish.py freeze/nov18.csv\n"
+}

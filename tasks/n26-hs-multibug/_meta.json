@@ -1,0 +1,27 @@
+{
+  "id": "n26-hs-multibug",
+  "lang": "haskell",
+  "visible_cmd": [
+    "runghc",
+    "Test.hs"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "Test.hs"
+  ],
+  "allowed_bash": [
+    "ghc",
+    "runghc",
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "fix",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Repairs interacting export decoding, geometric assignment, chronology and first-pass measurement errors across four modules. Edge-touching regions, same-clock samples and regressions can change which observations are censored.",
+  "notes": "Hidden grade.py checks the two frozen client/type modules before running Hidden.hs via runghc. All hidden files are flat."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "n10-py-perf",
+  "lang": "python",
+  "visible_cmd": [
+    "python3",
+    "test_coverage.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "test_hidden.py"
+  ],
+  "visible_test_files": [
+    "test_coverage.py"
+  ],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 11,
+  "what_it_discriminates": "Maintains document-frequency ranks on an editable card stack and answers exact suffix surveys within a wall-clock budget.",
+  "notes": "The hidden Python test uses POSIX ITIMER_REAL around the 2-second replay. measure.py is an author calibration tool."
+}

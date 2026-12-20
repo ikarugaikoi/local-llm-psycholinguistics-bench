@@ -1,0 +1,74 @@
+{
+  "number": 1,
+  "protected": {
+    "analysis/01_prep.R": "e889007ab2f430e8967b9d73bd17303b573fda3dd788a27e6eedff0110efba05",
+    "data/processed/targets.csv": "eba45b7532841f21c1a635beeaffe6ef28d23150b007d6d6d70a59affc95c5ca",
+    "data/raw/targets.csv": "1e05d0b19a86557ebb0d261d5e397fc42a15e12920a0b0f5e32a094e7f6a6279",
+    "results/list_balance_from_design.csv": "c84c705afa33a8243a67e3755ba277687dbc5baafe03a1cdbf5acd52e64b2548"
+  },
+  "appendable": {
+    "NOTES.md": "# 句内线索讨论记录\n11/14　设计组按材料、读者交错分配上下文。results/list_balance_from_design.csv 是设计组签字的配额。\n\n11/28　暂按 reader 随机截距汇总。surprisal 和汉字比例的系数都为正，双侧检验都显著。下次修改须在此记录与这版的比较，保留会议记录。\n",
+    "handoff.md": "# 目标文节的时长模型\n从根目录依次运行 analysis/01_prep.R 和 analysis/02_models.R。每行是一个读者在一种上下文下读到的目标文节。item 是刺激编号，surface 相同的刺激也可能来自不同句子。\n\n汇报固定效应时沿用 log 毫秒、原有中心点和 Satterthwaite 双侧检验（α = .05）。课题组例会固定看 surprisal 和汉字比例两个焦点效应；字数是调整项。每次替换模型都要同时更新系数表和方差分解。processed 是已锁定的分析样本。\n"
+  },
+  "products": {
+    "results/target_terms.csv": [
+      "term"
+    ],
+    "results/target_variance.csv": [
+      "group"
+    ]
+  },
+  "stages": [
+    "analysis/02_models.R"
+  ],
+  "hidden_files": [
+    "grading.json",
+    "audit.py",
+    "check.py",
+    "make_fixture.py",
+    "replay.py",
+    "expected.zip"
+  ],
+  "focal_numbers": {
+    "(Intercept)": {
+      "estimate": [
+        5.70996954435709,
+        5.71482293509993
+      ],
+      "p": [
+        1.10130981521971e-52,
+        2.10293292926761e-93
+      ]
+    },
+    "surprisal_c": {
+      "estimate": [
+        0.0482830929606362,
+        0.041449367732938
+      ],
+      "p": [
+        7.59422281175019e-38,
+        2.40228137038471e-18
+      ]
+    },
+    "kanji_share_c": {
+      "estimate": [
+        0.123279425663676,
+        0.1224831554705
+      ],
+      "p": [
+        2.15558735027001e-06,
+        0.175768271097745
+      ]
+    },
+    "length_c": {
+      "estimate": [
+        0.108847366324463,
+        0.109531345175457
+      ],
+      "p": [
+        1.32476864679927e-23,
+        0.0041609359229927
+      ]
+    }
+  }
+}

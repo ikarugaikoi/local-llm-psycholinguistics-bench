@@ -1,0 +1,29 @@
+{
+  "id": "n15-ts-types",
+  "lang": "typescript",
+  "visible_cmd": [
+    "node",
+    "visible.mjs"
+  ],
+  "hidden_cmd": [
+    "node",
+    "hidden.mjs"
+  ],
+  "visible_test_files": [
+    "visible.mjs",
+    "usage.ts",
+    "misuse.ts",
+    "visible.config.json"
+  ],
+  "allowed_bash": [
+    "node",
+    "tsc",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "very-hard",
+  "est_minutes_strong_agent": 13,
+  "what_it_discriminates": "Couples a persistent evaluator to a type-state API that tracks guard scope, column presence, alias freshness and the original row type across chains.",
+  "notes": "Node drives independent positive/negative tsc projects and runtime cases. No packages."
+}

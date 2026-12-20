@@ -1,0 +1,32 @@
+{
+  "id": "n11-rs-zerocopy",
+  "lang": "rust",
+  "visible_cmd": [
+    "cargo",
+    "test",
+    "--offline",
+    "--test",
+    "visible",
+    "--",
+    "--nocapture"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "grade.py"
+  ],
+  "visible_test_files": [
+    "tests/visible.rs"
+  ],
+  "allowed_bash": [
+    "cargo",
+    "rustc",
+    "ls",
+    "cat",
+    "python3"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 9,
+  "what_it_discriminates": "Requires slice provenance as well as correct escape decoding, first-error precedence and scalar coordinates.",
+  "notes": "Overlay hidden/ at the crate root. grade.py verifies fixed inputs, installs hidden.rs as tests/hidden.rs, and runs the offline Cargo integration test."
+}

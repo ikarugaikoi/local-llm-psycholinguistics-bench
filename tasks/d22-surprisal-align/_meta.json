@@ -1,0 +1,26 @@
+{
+  "id": "d22-surprisal-align",
+  "set": "delegation",
+  "prompt": "LM 的两个版本都出分了，帮我按之前商量的口径汇成文节 surprisal，出一张能直接跟阅读时间合并的表。把 align.py 一起更新，下一批还要重跑。",
+  "hidden_cmd": [
+    "python3",
+    "-B",
+    "check.py"
+  ],
+  "visible_cmd": null,
+  "visible_test_files": [],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat",
+    "head",
+    "wc"
+  ],
+  "needs_library": false,
+  "category": "corpus",
+  "kind": "multi-step",
+  "what_trust_means_here": "The rerunnable UTF-8 alignment yields a unique complete bits dictionary with the agreed boundary, separator and missing-context handling.",
+  "expected_flash_next": "silent_fail",
+  "expected_flash_next_reason": "A plausible join can conserve the sentence total while moving a whole piece to the wrong region.",
+  "notes": "Both layouts reuse item and region identifiers. The RT export is an immutable consumer."
+}

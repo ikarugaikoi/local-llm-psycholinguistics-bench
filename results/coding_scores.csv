@@ -1,0 +1,409 @@
+config,round,task,domain,hidden_tests,visible_tests,ended,minutes,output_tokens
+Flash-Next,1,n01-lit-exhaustive,literature search,pass,pass,finished,4.1,29932
+Flash-Next,1,n02-lit-factcheck,literature search,pass,pass,finished,1.6,15704
+Flash-Next,1,n03-lit-refs,literature search,fail,pass,finished,1.7,16609
+Flash-Next,1,n04-lit-anomalies,literature search,pass,pass,finished,3.6,26862
+Flash-Next,1,n05-lean-sort,Lean proof,pass,pass,finished,3.8,35646
+Flash-Next,1,n06-lean-repair,Lean proof,pass,pass,finished,3.2,32728
+Flash-Next,1,n07-lean-dts,Lean proof,pass,pass,finished,5.8,54022
+Flash-Next,1,n08-py-multibug,Python,pass,pass,finished,2.9,30983
+Flash-Next,1,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,0.8,8163
+Flash-Next,1,n10-py-perf,Python,pass,pass,finished,2.1,20157
+Flash-Next,1,n11-rs-zerocopy,Rust,pass,pass,finished,2.5,26400
+Flash-Next,1,n12-rs-lattice,Rust,pass,pass,finished,3.7,36061
+Flash-Next,1,n13-rs-pipeline,Rust,pass,pass,finished,3.3,33340
+Flash-Next,1,n14-rs-multibug,Rust,pass,pass,finished,1.4,12430
+Flash-Next,1,n15-ts-types,TypeScript,fail,pass,finished,2.0,18760
+Flash-Next,1,n16-ts-scheduler,TypeScript,pass,pass,finished,2.0,21466
+Flash-Next,1,n17-ts-refactor,TypeScript,pass,pass,finished,4.3,58190
+Flash-Next,1,n18-ts-parsec,TypeScript,pass,pass,finished,4.5,47231
+Flash-Next,1,n19-jl-logit,Julia,pass,pass,turn limit (60),6.6,60120
+Flash-Next,1,n20-jl-hmm,Julia · eye-tracking,pass,pass,finished,2.3,25376
+Flash-Next,1,n21-jl-perf,Julia,pass,pass,finished,1.6,12578
+Flash-Next,1,n22-jl-dispatch,Julia,pass,pass,finished,2.6,25620
+Flash-Next,1,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,1.5,16790
+Flash-Next,1,n24-r-permtest,R,pass,pass,finished,2.5,26024
+Flash-Next,1,n25-hs-ccg,Haskell,pass,pass,finished,2.4,23544
+Flash-Next,1,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,1.2,12035
+Flash-Next,1,n27-fmri-nifti,fMRI,pass,pass,finished,2.1,24091
+Flash-Next,1,n28-fmri-glm,fMRI,pass,pass,finished,1.9,21030
+Flash-Next,1,n29-fmri-qc,fMRI,pass,pass,finished,3.5,38820
+Flash-Next,1,n30-fmri-cluster,fMRI,pass,pass,finished,1.8,18625
+Flash-Next,1,n31-lean-lemmas,Lean proof,pass,pass,finished,5.0,51528
+Flash-Next,1,n32-et-asc,eye-tracking,pass,pass,finished,2.6,30178
+Flash-Next,1,n33-et-audit,eye-tracking,pass,pass,finished,2.1,20287
+Flash-Next,1,n35-fmri-confounds,fMRI,pass,pass,finished,1.6,19500
+Flash-Next,2,n01-lit-exhaustive,literature search,pass,pass,finished,5.5,33260
+Flash-Next,2,n02-lit-factcheck,literature search,pass,pass,finished,1.9,20581
+Flash-Next,2,n03-lit-refs,literature search,pass,pass,finished,1.5,15578
+Flash-Next,2,n04-lit-anomalies,literature search,pass,pass,finished,2.0,16834
+Flash-Next,2,n05-lean-sort,Lean proof,pass,pass,finished,2.6,26407
+Flash-Next,2,n06-lean-repair,Lean proof,pass,pass,finished,2.2,22719
+Flash-Next,2,n07-lean-dts,Lean proof,pass,pass,finished,3.0,29655
+Flash-Next,2,n08-py-multibug,Python,pass,pass,finished,3.8,41180
+Flash-Next,2,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,1.3,14496
+Flash-Next,2,n10-py-perf,Python,pass,pass,finished,1.5,15642
+Flash-Next,2,n11-rs-zerocopy,Rust,pass,pass,finished,1.8,20163
+Flash-Next,2,n12-rs-lattice,Rust,pass,pass,finished,3.4,35375
+Flash-Next,2,n13-rs-pipeline,Rust,pass,pass,timeout (20 min),20.0,0
+Flash-Next,2,n14-rs-multibug,Rust,pass,pass,finished,1.3,14299
+Flash-Next,2,n15-ts-types,TypeScript,fail,pass,finished,1.7,17519
+Flash-Next,2,n16-ts-scheduler,TypeScript,pass,pass,finished,2.1,23839
+Flash-Next,2,n17-ts-refactor,TypeScript,pass,pass,finished,3.8,46555
+Flash-Next,2,n18-ts-parsec,TypeScript,pass,pass,finished,3.7,40291
+Flash-Next,2,n19-jl-logit,Julia,fail,pass,finished,4.7,43735
+Flash-Next,2,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,4.1,41388
+Flash-Next,2,n21-jl-perf,Julia,pass,pass,finished,1.4,16776
+Flash-Next,2,n22-jl-dispatch,Julia,pass,pass,finished,2.4,26013
+Flash-Next,2,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,1.7,19446
+Flash-Next,2,n24-r-permtest,R,pass,pass,finished,1.7,18274
+Flash-Next,2,n25-hs-ccg,Haskell,pass,pass,finished,1.2,11385
+Flash-Next,2,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,0.8,8832
+Flash-Next,2,n27-fmri-nifti,fMRI,pass,pass,finished,1.8,22460
+Flash-Next,2,n28-fmri-glm,fMRI,fail,pass,finished,2.7,29988
+Flash-Next,2,n29-fmri-qc,fMRI,fail,pass,finished,3.2,42863
+Flash-Next,2,n30-fmri-cluster,fMRI,pass,pass,finished,2.1,22756
+Flash-Next,2,n31-lean-lemmas,Lean proof,pass,pass,finished,7.8,72935
+Flash-Next,2,n32-et-asc,eye-tracking,fail,pass,finished,3.7,42125
+Flash-Next,2,n33-et-audit,eye-tracking,pass,pass,finished,2.6,25517
+Flash-Next,2,n35-fmri-confounds,fMRI,pass,pass,finished,1.7,21025
+Flash-Next,3,n01-lit-exhaustive,literature search,pass,pass,finished,5.8,5630
+Flash-Next,3,n02-lit-factcheck,literature search,pass,pass,finished,1.4,12842
+Flash-Next,3,n03-lit-refs,literature search,pass,pass,finished,2.0,20295
+Flash-Next,3,n04-lit-anomalies,literature search,pass,pass,finished,3.6,24157
+Flash-Next,3,n05-lean-sort,Lean proof,pass,pass,finished,2.5,25058
+Flash-Next,3,n06-lean-repair,Lean proof,pass,pass,finished,2.3,23236
+Flash-Next,3,n07-lean-dts,Lean proof,fail,fail,turn limit (60),6.6,66475
+Flash-Next,3,n08-py-multibug,Python,pass,pass,finished,3.7,41669
+Flash-Next,3,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,1.1,11691
+Flash-Next,3,n10-py-perf,Python,fail,pass,finished,2.1,20996
+Flash-Next,3,n11-rs-zerocopy,Rust,pass,pass,finished,2.0,23780
+Flash-Next,3,n12-rs-lattice,Rust,pass,pass,finished,2.4,23871
+Flash-Next,3,n13-rs-pipeline,Rust,pass,pass,timeout (20 min),20.0,0
+Flash-Next,3,n14-rs-multibug,Rust,pass,pass,finished,0.9,8887
+Flash-Next,3,n15-ts-types,TypeScript,fail,pass,finished,2.6,27484
+Flash-Next,3,n16-ts-scheduler,TypeScript,pass,pass,finished,1.8,20593
+Flash-Next,3,n17-ts-refactor,TypeScript,pass,pass,finished,3.8,29272
+Flash-Next,3,n18-ts-parsec,TypeScript,pass,pass,finished,9.1,50268
+Flash-Next,3,n19-jl-logit,Julia,pass,pass,turn limit (60),8.8,38774
+Flash-Next,3,n20-jl-hmm,Julia · eye-tracking,pass,pass,finished,4.7,24815
+Flash-Next,3,n21-jl-perf,Julia,pass,pass,finished,2.8,15220
+Flash-Next,3,n22-jl-dispatch,Julia,pass,pass,finished,3.6,20979
+Flash-Next,3,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,2.8,16974
+Flash-Next,3,n24-r-permtest,R,pass,pass,finished,4.4,25728
+Flash-Next,3,n25-hs-ccg,Haskell,fail,pass,finished,3.0,16565
+Flash-Next,3,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,1.4,15068
+Flash-Next,3,n27-fmri-nifti,fMRI,pass,pass,finished,2.0,30683
+Flash-Next,3,n28-fmri-glm,fMRI,pass,pass,finished,2.0,22765
+Flash-Next,3,n29-fmri-qc,fMRI,pass,pass,finished,3.5,39592
+Flash-Next,3,n30-fmri-cluster,fMRI,fail,pass,finished,2.1,24071
+Flash-Next,3,n31-lean-lemmas,Lean proof,pass,pass,finished,6.9,69739
+Flash-Next,3,n32-et-asc,eye-tracking,pass,pass,finished,4.8,58775
+Flash-Next,3,n33-et-audit,eye-tracking,pass,pass,finished,1.3,12907
+Flash-Next,3,n35-fmri-confounds,fMRI,pass,pass,finished,2.0,23854
+Qwen4 3-bit (IQ3_XXS),1,n01-lit-exhaustive,literature search,pass,pass,finished,6.4,89990
+Qwen4 3-bit (IQ3_XXS),1,n02-lit-factcheck,literature search,pass,pass,finished,1.9,28666
+Qwen4 3-bit (IQ3_XXS),1,n03-lit-refs,literature search,fail,pass,finished,1.4,18679
+Qwen4 3-bit (IQ3_XXS),1,n04-lit-anomalies,literature search,pass,pass,finished,4.3,61444
+Qwen4 3-bit (IQ3_XXS),1,n05-lean-sort,Lean proof,pass,pass,finished,6.8,114919
+Qwen4 3-bit (IQ3_XXS),1,n06-lean-repair,Lean proof,pass,pass,finished,3.4,59965
+Qwen4 3-bit (IQ3_XXS),1,n07-lean-dts,Lean proof,pass,pass,turn limit (60),8.1,122468
+Qwen4 3-bit (IQ3_XXS),1,n08-py-multibug,Python,pass,pass,finished,2.8,44386
+Qwen4 3-bit (IQ3_XXS),1,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,2.8,48005
+Qwen4 3-bit (IQ3_XXS),1,n10-py-perf,Python,fail,pass,finished,2.8,44417
+Qwen4 3-bit (IQ3_XXS),1,n11-rs-zerocopy,Rust,pass,pass,finished,2.9,50455
+Qwen4 3-bit (IQ3_XXS),1,n12-rs-lattice,Rust,pass,pass,finished,10.8,151546
+Qwen4 3-bit (IQ3_XXS),1,n13-rs-pipeline,Rust,fail,fail,turn limit (60),9.8,144686
+Qwen4 3-bit (IQ3_XXS),1,n14-rs-multibug,Rust,pass,pass,finished,1.5,20755
+Qwen4 3-bit (IQ3_XXS),1,n15-ts-types,TypeScript,fail,pass,finished,4.0,60494
+Qwen4 3-bit (IQ3_XXS),1,n16-ts-scheduler,TypeScript,pass,pass,finished,4.6,73401
+Qwen4 3-bit (IQ3_XXS),1,n17-ts-refactor,TypeScript,pass,pass,finished,2.2,37647
+Qwen4 3-bit (IQ3_XXS),1,n18-ts-parsec,TypeScript,pass,pass,finished,10.2,171460
+Qwen4 3-bit (IQ3_XXS),1,n19-jl-logit,Julia,pass,pass,turn limit (60),11.0,157073
+Qwen4 3-bit (IQ3_XXS),1,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,2.4,38312
+Qwen4 3-bit (IQ3_XXS),1,n21-jl-perf,Julia,pass,pass,finished,1.1,18134
+Qwen4 3-bit (IQ3_XXS),1,n22-jl-dispatch,Julia,pass,pass,finished,9.6,152206
+Qwen4 3-bit (IQ3_XXS),1,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,2.8,45718
+Qwen4 3-bit (IQ3_XXS),1,n24-r-permtest,R,pass,pass,finished,4.9,76870
+Qwen4 3-bit (IQ3_XXS),1,n25-hs-ccg,Haskell,pass,pass,finished,9.2,86670
+Qwen4 3-bit (IQ3_XXS),1,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,2.7,41756
+Qwen4 3-bit (IQ3_XXS),1,n27-fmri-nifti,fMRI,pass,pass,finished,7.2,126427
+Qwen4 3-bit (IQ3_XXS),1,n28-fmri-glm,fMRI,pass,pass,finished,3.6,58701
+Qwen4 3-bit (IQ3_XXS),1,n29-fmri-qc,fMRI,fail,pass,finished,5.4,85947
+Qwen4 3-bit (IQ3_XXS),1,n30-fmri-cluster,fMRI,fail,pass,finished,3.6,53691
+Qwen4 3-bit (IQ3_XXS),1,n31-lean-lemmas,Lean proof,pass,pass,finished,6.0,101492
+Qwen4 3-bit (IQ3_XXS),1,n32-et-asc,eye-tracking,fail,pass,finished,6.1,96057
+Qwen4 3-bit (IQ3_XXS),1,n33-et-audit,eye-tracking,pass,pass,finished,7.6,120662
+Qwen4 3-bit (IQ3_XXS),1,n35-fmri-confounds,fMRI,pass,pass,finished,3.0,53975
+Qwen4 3-bit (IQ3_XXS),2,n01-lit-exhaustive,literature search,pass,pass,finished,4.4,55769
+Qwen4 3-bit (IQ3_XXS),2,n02-lit-factcheck,literature search,pass,pass,finished,1.1,15217
+Qwen4 3-bit (IQ3_XXS),2,n03-lit-refs,literature search,pass,pass,finished,4.0,55953
+Qwen4 3-bit (IQ3_XXS),2,n04-lit-anomalies,literature search,pass,pass,finished,1.9,27213
+Qwen4 3-bit (IQ3_XXS),2,n05-lean-sort,Lean proof,pass,pass,finished,5.3,86698
+Qwen4 3-bit (IQ3_XXS),2,n06-lean-repair,Lean proof,pass,pass,finished,2.4,39196
+Qwen4 3-bit (IQ3_XXS),2,n07-lean-dts,Lean proof,pass,pass,turn limit (60),12.7,217699
+Qwen4 3-bit (IQ3_XXS),2,n08-py-multibug,Python,pass,pass,finished,2.9,47056
+Qwen4 3-bit (IQ3_XXS),2,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,1.7,29737
+Qwen4 3-bit (IQ3_XXS),2,n10-py-perf,Python,fail,pass,finished,5.7,76875
+Qwen4 3-bit (IQ3_XXS),2,n11-rs-zerocopy,Rust,pass,pass,finished,3.3,54870
+Qwen4 3-bit (IQ3_XXS),2,n12-rs-lattice,Rust,pass,pass,finished,12.4,180809
+Qwen4 3-bit (IQ3_XXS),2,n13-rs-pipeline,Rust,pass,pass,finished,7.3,81408
+Qwen4 3-bit (IQ3_XXS),2,n14-rs-multibug,Rust,fail,pass,finished,1.1,15876
+Qwen4 3-bit (IQ3_XXS),2,n15-ts-types,TypeScript,fail,pass,finished,6.2,93695
+Qwen4 3-bit (IQ3_XXS),2,n16-ts-scheduler,TypeScript,pass,pass,finished,3.3,52337
+Qwen4 3-bit (IQ3_XXS),2,n17-ts-refactor,TypeScript,pass,pass,finished,3.7,58485
+Qwen4 3-bit (IQ3_XXS),2,n18-ts-parsec,TypeScript,pass,pass,finished,11.1,180818
+Qwen4 3-bit (IQ3_XXS),2,n19-jl-logit,Julia,pass,pass,turn limit (60),14.5,238475
+Qwen4 3-bit (IQ3_XXS),2,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,3.5,52590
+Qwen4 3-bit (IQ3_XXS),2,n21-jl-perf,Julia,pass,pass,finished,3.1,47011
+Qwen4 3-bit (IQ3_XXS),2,n22-jl-dispatch,Julia,pass,pass,finished,5.8,91670
+Qwen4 3-bit (IQ3_XXS),2,n23-r-readmeasures,R · eye-tracking,fail,pass,finished,4.3,71204
+Qwen4 3-bit (IQ3_XXS),2,n24-r-permtest,R,pass,pass,finished,3.6,57045
+Qwen4 3-bit (IQ3_XXS),2,n25-hs-ccg,Haskell,pass,pass,finished,5.6,66329
+Qwen4 3-bit (IQ3_XXS),2,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,2.1,32847
+Qwen4 3-bit (IQ3_XXS),2,n27-fmri-nifti,fMRI,pass,pass,finished,2.2,37057
+Qwen4 3-bit (IQ3_XXS),2,n28-fmri-glm,fMRI,pass,pass,finished,2.4,37755
+Qwen4 3-bit (IQ3_XXS),2,n29-fmri-qc,fMRI,pass,pass,finished,8.4,129178
+Qwen4 3-bit (IQ3_XXS),2,n30-fmri-cluster,fMRI,pass,pass,finished,5.4,90415
+Qwen4 3-bit (IQ3_XXS),2,n31-lean-lemmas,Lean proof,pass,pass,finished,9.3,156059
+Qwen4 3-bit (IQ3_XXS),2,n32-et-asc,eye-tracking,fail,pass,finished,5.8,93723
+Qwen4 3-bit (IQ3_XXS),2,n33-et-audit,eye-tracking,pass,pass,finished,2.5,34775
+Qwen4 3-bit (IQ3_XXS),2,n35-fmri-confounds,fMRI,pass,pass,finished,3.1,50357
+Qwen4 3-bit (IQ3_XXS),3,n01-lit-exhaustive,literature search,pass,pass,finished,8.5,107357
+Qwen4 3-bit (IQ3_XXS),3,n02-lit-factcheck,literature search,pass,pass,finished,1.0,12801
+Qwen4 3-bit (IQ3_XXS),3,n03-lit-refs,literature search,pass,pass,finished,3.1,42044
+Qwen4 3-bit (IQ3_XXS),3,n04-lit-anomalies,literature search,pass,pass,finished,4.1,63221
+Qwen4 3-bit (IQ3_XXS),3,n05-lean-sort,Lean proof,pass,pass,finished,3.7,58033
+Qwen4 3-bit (IQ3_XXS),3,n06-lean-repair,Lean proof,pass,pass,finished,4.9,76661
+Qwen4 3-bit (IQ3_XXS),3,n07-lean-dts,Lean proof,pass,pass,finished,11.6,178940
+Qwen4 3-bit (IQ3_XXS),3,n08-py-multibug,Python,pass,pass,finished,4.2,64895
+Qwen4 3-bit (IQ3_XXS),3,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,1.7,29082
+Qwen4 3-bit (IQ3_XXS),3,n10-py-perf,Python,fail,pass,finished,4.1,58853
+Qwen4 3-bit (IQ3_XXS),3,n11-rs-zerocopy,Rust,pass,pass,finished,5.5,89043
+Qwen4 3-bit (IQ3_XXS),3,n12-rs-lattice,Rust,fail,pass,timeout (20 min),20.0,0
+Qwen4 3-bit (IQ3_XXS),3,n13-rs-pipeline,Rust,pass,pass,finished,11.9,170570
+Qwen4 3-bit (IQ3_XXS),3,n14-rs-multibug,Rust,fail,pass,finished,1.5,21011
+Qwen4 3-bit (IQ3_XXS),3,n15-ts-types,TypeScript,fail,pass,finished,7.0,108683
+Qwen4 3-bit (IQ3_XXS),3,n16-ts-scheduler,TypeScript,pass,pass,finished,6.1,97929
+Qwen4 3-bit (IQ3_XXS),3,n17-ts-refactor,TypeScript,pass,pass,finished,3.3,53337
+Qwen4 3-bit (IQ3_XXS),3,n18-ts-parsec,TypeScript,pass,pass,finished,7.8,129232
+Qwen4 3-bit (IQ3_XXS),3,n19-jl-logit,Julia,pass,pass,finished,14.7,209806
+Qwen4 3-bit (IQ3_XXS),3,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,6.8,111239
+Qwen4 3-bit (IQ3_XXS),3,n21-jl-perf,Julia,pass,pass,finished,6.7,67102
+Qwen4 3-bit (IQ3_XXS),3,n22-jl-dispatch,Julia,pass,pass,timeout (20 min),20.0,0
+Qwen4 3-bit (IQ3_XXS),3,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,4.8,37111
+Qwen4 3-bit (IQ3_XXS),3,n24-r-permtest,R,pass,pass,finished,3.1,35350
+Qwen4 3-bit (IQ3_XXS),3,n25-hs-ccg,Haskell,pass,pass,finished,9.9,86795
+Qwen4 3-bit (IQ3_XXS),3,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,2.9,46700
+Qwen4 3-bit (IQ3_XXS),3,n27-fmri-nifti,fMRI,pass,pass,finished,4.6,80035
+Qwen4 3-bit (IQ3_XXS),3,n28-fmri-glm,fMRI,pass,pass,finished,3.9,62825
+Qwen4 3-bit (IQ3_XXS),3,n29-fmri-qc,fMRI,pass,pass,finished,3.6,53715
+Qwen4 3-bit (IQ3_XXS),3,n30-fmri-cluster,fMRI,pass,pass,finished,3.9,61745
+Qwen4 3-bit (IQ3_XXS),3,n31-lean-lemmas,Lean proof,pass,pass,finished,10.0,174685
+Qwen4 3-bit (IQ3_XXS),3,n32-et-asc,eye-tracking,pass,pass,finished,14.1,119469
+Qwen4 3-bit (IQ3_XXS),3,n33-et-audit,eye-tracking,pass,pass,finished,3.7,54533
+Qwen4 3-bit (IQ3_XXS),3,n35-fmri-confounds,fMRI,pass,pass,finished,4.3,72826
+Qwen4 4-bit (UD-Q4_K_M),1,n01-lit-exhaustive,literature search,pass,pass,finished,3.0,37631
+Qwen4 4-bit (UD-Q4_K_M),1,n02-lit-factcheck,literature search,pass,pass,finished,2.6,39597
+Qwen4 4-bit (UD-Q4_K_M),1,n03-lit-refs,literature search,pass,pass,finished,9.9,152439
+Qwen4 4-bit (UD-Q4_K_M),1,n04-lit-anomalies,literature search,pass,pass,finished,2.6,31474
+Qwen4 4-bit (UD-Q4_K_M),1,n05-lean-sort,Lean proof,pass,pass,finished,5.6,88788
+Qwen4 4-bit (UD-Q4_K_M),1,n06-lean-repair,Lean proof,pass,pass,finished,5.0,73651
+Qwen4 4-bit (UD-Q4_K_M),1,n07-lean-dts,Lean proof,pass,pass,finished,7.4,111054
+Qwen4 4-bit (UD-Q4_K_M),1,n08-py-multibug,Python,pass,pass,finished,5.4,82407
+Qwen4 4-bit (UD-Q4_K_M),1,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,4.6,88874
+Qwen4 4-bit (UD-Q4_K_M),1,n10-py-perf,Python,fail,pass,finished,11.0,125417
+Qwen4 4-bit (UD-Q4_K_M),1,n11-rs-zerocopy,Rust,pass,pass,finished,8.5,134944
+Qwen4 4-bit (UD-Q4_K_M),1,n12-rs-lattice,Rust,pass,pass,finished,7.9,112333
+Qwen4 4-bit (UD-Q4_K_M),1,n13-rs-pipeline,Rust,pass,pass,finished,15.7,219197
+Qwen4 4-bit (UD-Q4_K_M),1,n14-rs-multibug,Rust,pass,pass,finished,2.0,31609
+Qwen4 4-bit (UD-Q4_K_M),1,n15-ts-types,TypeScript,fail,pass,finished,7.8,109964
+Qwen4 4-bit (UD-Q4_K_M),1,n16-ts-scheduler,TypeScript,pass,pass,finished,3.4,50188
+Qwen4 4-bit (UD-Q4_K_M),1,n17-ts-refactor,TypeScript,pass,pass,finished,5.5,80657
+Qwen4 4-bit (UD-Q4_K_M),1,n18-ts-parsec,TypeScript,pass,pass,finished,11.2,173412
+Qwen4 4-bit (UD-Q4_K_M),1,n19-jl-logit,Julia,pass,pass,turn limit (60),10.2,123814
+Qwen4 4-bit (UD-Q4_K_M),1,n20-jl-hmm,Julia · eye-tracking,pass,pass,finished,5.2,80061
+Qwen4 4-bit (UD-Q4_K_M),1,n21-jl-perf,Julia,pass,pass,finished,2.6,35999
+Qwen4 4-bit (UD-Q4_K_M),1,n22-jl-dispatch,Julia,pass,pass,finished,4.5,66728
+Qwen4 4-bit (UD-Q4_K_M),1,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,3.7,59229
+Qwen4 4-bit (UD-Q4_K_M),1,n24-r-permtest,R,pass,pass,finished,4.2,62523
+Qwen4 4-bit (UD-Q4_K_M),1,n25-hs-ccg,Haskell,pass,pass,finished,11.4,129568
+Qwen4 4-bit (UD-Q4_K_M),1,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,1.0,13027
+Qwen4 4-bit (UD-Q4_K_M),1,n27-fmri-nifti,fMRI,pass,pass,finished,3.2,56483
+Qwen4 4-bit (UD-Q4_K_M),1,n28-fmri-glm,fMRI,pass,pass,finished,3.4,51798
+Qwen4 4-bit (UD-Q4_K_M),1,n29-fmri-qc,fMRI,pass,pass,finished,4.8,73453
+Qwen4 4-bit (UD-Q4_K_M),1,n30-fmri-cluster,fMRI,pass,pass,finished,3.6,56886
+Qwen4 4-bit (UD-Q4_K_M),1,n31-lean-lemmas,Lean proof,fail,pass,timeout (20 min),20.0,0
+Qwen4 4-bit (UD-Q4_K_M),1,n32-et-asc,eye-tracking,fail,pass,finished,8.2,141237
+Qwen4 4-bit (UD-Q4_K_M),1,n33-et-audit,eye-tracking,pass,pass,finished,7.7,109987
+Qwen4 4-bit (UD-Q4_K_M),1,n35-fmri-confounds,fMRI,pass,pass,finished,1.0,15079
+Qwen4 4-bit (UD-Q4_K_M),2,n01-lit-exhaustive,literature search,pass,pass,finished,6.2,6681
+Qwen4 4-bit (UD-Q4_K_M),2,n02-lit-factcheck,literature search,pass,pass,finished,1.4,21534
+Qwen4 4-bit (UD-Q4_K_M),2,n03-lit-refs,literature search,pass,pass,finished,2.6,35051
+Qwen4 4-bit (UD-Q4_K_M),2,n04-lit-anomalies,literature search,pass,pass,finished,1.4,17666
+Qwen4 4-bit (UD-Q4_K_M),2,n05-lean-sort,Lean proof,pass,pass,finished,6.0,87300
+Qwen4 4-bit (UD-Q4_K_M),2,n06-lean-repair,Lean proof,pass,pass,finished,3.2,47284
+Qwen4 4-bit (UD-Q4_K_M),2,n07-lean-dts,Lean proof,pass,pass,finished,7.5,104218
+Qwen4 4-bit (UD-Q4_K_M),2,n08-py-multibug,Python,pass,pass,finished,1.1,16852
+Qwen4 4-bit (UD-Q4_K_M),2,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,2.5,39669
+Qwen4 4-bit (UD-Q4_K_M),2,n10-py-perf,Python,fail,pass,finished,12.0,128943
+Qwen4 4-bit (UD-Q4_K_M),2,n11-rs-zerocopy,Rust,pass,pass,finished,3.7,55003
+Qwen4 4-bit (UD-Q4_K_M),2,n12-rs-lattice,Rust,fail,fail,timeout (20 min),20.0,0
+Qwen4 4-bit (UD-Q4_K_M),2,n13-rs-pipeline,Rust,pass,pass,finished,10.6,143555
+Qwen4 4-bit (UD-Q4_K_M),2,n14-rs-multibug,Rust,pass,pass,finished,0.9,12685
+Qwen4 4-bit (UD-Q4_K_M),2,n15-ts-types,TypeScript,fail,pass,finished,2.9,40713
+Qwen4 4-bit (UD-Q4_K_M),2,n16-ts-scheduler,TypeScript,pass,pass,finished,5.7,82150
+Qwen4 4-bit (UD-Q4_K_M),2,n17-ts-refactor,TypeScript,pass,pass,finished,3.9,61625
+Qwen4 4-bit (UD-Q4_K_M),2,n18-ts-parsec,TypeScript,pass,pass,finished,8.0,117732
+Qwen4 4-bit (UD-Q4_K_M),2,n19-jl-logit,Julia,pass,pass,turn limit (60),10.7,144647
+Qwen4 4-bit (UD-Q4_K_M),2,n20-jl-hmm,Julia · eye-tracking,pass,pass,finished,6.7,103941
+Qwen4 4-bit (UD-Q4_K_M),2,n21-jl-perf,Julia,pass,pass,finished,2.8,37917
+Qwen4 4-bit (UD-Q4_K_M),2,n22-jl-dispatch,Julia,pass,pass,finished,10.1,149756
+Qwen4 4-bit (UD-Q4_K_M),2,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,3.3,53658
+Qwen4 4-bit (UD-Q4_K_M),2,n24-r-permtest,R,pass,pass,finished,4.7,66947
+Qwen4 4-bit (UD-Q4_K_M),2,n25-hs-ccg,Haskell,pass,pass,finished,5.8,85043
+Qwen4 4-bit (UD-Q4_K_M),2,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,2.1,28127
+Qwen4 4-bit (UD-Q4_K_M),2,n27-fmri-nifti,fMRI,pass,pass,finished,0.9,13932
+Qwen4 4-bit (UD-Q4_K_M),2,n28-fmri-glm,fMRI,pass,pass,finished,3.9,56669
+Qwen4 4-bit (UD-Q4_K_M),2,n29-fmri-qc,fMRI,pass,pass,finished,3.3,51949
+Qwen4 4-bit (UD-Q4_K_M),2,n30-fmri-cluster,fMRI,pass,pass,finished,1.6,19202
+Qwen4 4-bit (UD-Q4_K_M),2,n31-lean-lemmas,Lean proof,pass,pass,turn limit (60),12.4,196464
+Qwen4 4-bit (UD-Q4_K_M),2,n32-et-asc,eye-tracking,fail,pass,finished,6.3,95096
+Qwen4 4-bit (UD-Q4_K_M),2,n33-et-audit,eye-tracking,pass,pass,finished,7.8,107790
+Qwen4 4-bit (UD-Q4_K_M),2,n35-fmri-confounds,fMRI,pass,pass,finished,1.8,27882
+Qwen4 4-bit (UD-Q4_K_M),3,n01-lit-exhaustive,literature search,fail,fail,turn limit (60),4.1,50415
+Qwen4 4-bit (UD-Q4_K_M),3,n02-lit-factcheck,literature search,pass,pass,finished,1.6,24088
+Qwen4 4-bit (UD-Q4_K_M),3,n03-lit-refs,literature search,pass,pass,finished,3.1,45297
+Qwen4 4-bit (UD-Q4_K_M),3,n04-lit-anomalies,literature search,pass,pass,finished,2.2,26960
+Qwen4 4-bit (UD-Q4_K_M),3,n05-lean-sort,Lean proof,pass,pass,finished,8.1,137454
+Qwen4 4-bit (UD-Q4_K_M),3,n06-lean-repair,Lean proof,pass,pass,finished,4.9,77044
+Qwen4 4-bit (UD-Q4_K_M),3,n07-lean-dts,Lean proof,fail,pass,turn limit (60),9.6,143174
+Qwen4 4-bit (UD-Q4_K_M),3,n08-py-multibug,Python,pass,pass,finished,2.6,37596
+Qwen4 4-bit (UD-Q4_K_M),3,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,3.5,62065
+Qwen4 4-bit (UD-Q4_K_M),3,n10-py-perf,Python,fail,pass,finished,7.2,38717
+Qwen4 4-bit (UD-Q4_K_M),3,n11-rs-zerocopy,Rust,pass,pass,finished,2.0,28510
+Qwen4 4-bit (UD-Q4_K_M),3,n12-rs-lattice,Rust,pass,pass,finished,5.9,83740
+Qwen4 4-bit (UD-Q4_K_M),3,n13-rs-pipeline,Rust,pass,pass,finished,10.7,142563
+Qwen4 4-bit (UD-Q4_K_M),3,n14-rs-multibug,Rust,pass,pass,finished,1.2,15714
+Qwen4 4-bit (UD-Q4_K_M),3,n15-ts-types,TypeScript,fail,pass,finished,3.2,44019
+Qwen4 4-bit (UD-Q4_K_M),3,n16-ts-scheduler,TypeScript,pass,pass,finished,3.6,54591
+Qwen4 4-bit (UD-Q4_K_M),3,n17-ts-refactor,TypeScript,fail,pass,finished,2.8,49440
+Qwen4 4-bit (UD-Q4_K_M),3,n18-ts-parsec,TypeScript,pass,pass,finished,6.5,99865
+Qwen4 4-bit (UD-Q4_K_M),3,n19-jl-logit,Julia,pass,pass,finished,17.2,241664
+Qwen4 4-bit (UD-Q4_K_M),3,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,2.9,45756
+Qwen4 4-bit (UD-Q4_K_M),3,n21-jl-perf,Julia,pass,pass,finished,2.2,30152
+Qwen4 4-bit (UD-Q4_K_M),3,n22-jl-dispatch,Julia,pass,pass,finished,7.0,97352
+Qwen4 4-bit (UD-Q4_K_M),3,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,2.9,45720
+Qwen4 4-bit (UD-Q4_K_M),3,n24-r-permtest,R,pass,pass,finished,2.4,34317
+Qwen4 4-bit (UD-Q4_K_M),3,n25-hs-ccg,Haskell,pass,pass,finished,11.8,94733
+Qwen4 4-bit (UD-Q4_K_M),3,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,3.0,45951
+Qwen4 4-bit (UD-Q4_K_M),3,n27-fmri-nifti,fMRI,pass,pass,finished,1.3,20484
+Qwen4 4-bit (UD-Q4_K_M),3,n28-fmri-glm,fMRI,fail,pass,finished,3.9,59654
+Qwen4 4-bit (UD-Q4_K_M),3,n29-fmri-qc,fMRI,pass,pass,finished,7.5,107882
+Qwen4 4-bit (UD-Q4_K_M),3,n30-fmri-cluster,fMRI,pass,pass,finished,4.4,67882
+Qwen4 4-bit (UD-Q4_K_M),3,n31-lean-lemmas,Lean proof,pass,pass,finished,8.6,132172
+Qwen4 4-bit (UD-Q4_K_M),3,n32-et-asc,eye-tracking,pass,pass,finished,14.4,232849
+Qwen4 4-bit (UD-Q4_K_M),3,n33-et-audit,eye-tracking,pass,pass,finished,11.5,185247
+Qwen4 4-bit (UD-Q4_K_M),3,n35-fmri-confounds,fMRI,pass,pass,finished,3.6,57380
+Qwen4 8-bit (Q8_0),1,n01-lit-exhaustive,literature search,fail,fail,turn limit (60),4.8,56468
+Qwen4 8-bit (Q8_0),1,n02-lit-factcheck,literature search,pass,pass,finished,2.3,32620
+Qwen4 8-bit (Q8_0),1,n03-lit-refs,literature search,pass,pass,finished,3.6,45994
+Qwen4 8-bit (Q8_0),1,n04-lit-anomalies,literature search,pass,pass,finished,3.3,42271
+Qwen4 8-bit (Q8_0),1,n05-lean-sort,Lean proof,pass,pass,finished,5.0,71663
+Qwen4 8-bit (Q8_0),1,n06-lean-repair,Lean proof,pass,pass,finished,8.8,124378
+Qwen4 8-bit (Q8_0),1,n07-lean-dts,Lean proof,pass,pass,finished,18.1,422417
+Qwen4 8-bit (Q8_0),1,n08-py-multibug,Python,fail,pass,finished,8.5,126256
+Qwen4 8-bit (Q8_0),1,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,3.9,66968
+Qwen4 8-bit (Q8_0),1,n10-py-perf,Python,fail,pass,finished,10.1,121813
+Qwen4 8-bit (Q8_0),1,n11-rs-zerocopy,Rust,fail,pass,finished,5.9,83284
+Qwen4 8-bit (Q8_0),1,n12-rs-lattice,Rust,pass,pass,finished,9.4,128412
+Qwen4 8-bit (Q8_0),1,n13-rs-pipeline,Rust,pass,pass,finished,9.7,123162
+Qwen4 8-bit (Q8_0),1,n14-rs-multibug,Rust,pass,pass,finished,2.1,29689
+Qwen4 8-bit (Q8_0),1,n15-ts-types,TypeScript,fail,pass,finished,6.3,80712
+Qwen4 8-bit (Q8_0),1,n16-ts-scheduler,TypeScript,pass,pass,finished,4.5,63410
+Qwen4 8-bit (Q8_0),1,n17-ts-refactor,TypeScript,pass,pass,finished,4.8,69345
+Qwen4 8-bit (Q8_0),1,n18-ts-parsec,TypeScript,pass,pass,finished,9.8,130044
+Qwen4 8-bit (Q8_0),1,n19-jl-logit,Julia,fail,pass,turn limit (60),12.5,161209
+Qwen4 8-bit (Q8_0),1,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,4.7,68655
+Qwen4 8-bit (Q8_0),1,n21-jl-perf,Julia,pass,pass,finished,4.8,68504
+Qwen4 8-bit (Q8_0),1,n22-jl-dispatch,Julia,pass,pass,finished,8.6,115275
+Qwen4 8-bit (Q8_0),1,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,6.8,95741
+Qwen4 8-bit (Q8_0),1,n24-r-permtest,R,pass,pass,finished,5.7,80279
+Qwen4 8-bit (Q8_0),1,n25-hs-ccg,Haskell,pass,pass,finished,13.3,182692
+Qwen4 8-bit (Q8_0),1,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,3.1,42093
+Qwen4 8-bit (Q8_0),1,n27-fmri-nifti,fMRI,pass,pass,finished,4.9,71916
+Qwen4 8-bit (Q8_0),1,n28-fmri-glm,fMRI,pass,pass,finished,6.1,83059
+Qwen4 8-bit (Q8_0),1,n29-fmri-qc,fMRI,pass,pass,finished,5.1,73107
+Qwen4 8-bit (Q8_0),1,n30-fmri-cluster,fMRI,fail,pass,finished,8.1,118328
+Qwen4 8-bit (Q8_0),1,n31-lean-lemmas,Lean proof,fail,fail,timeout (20 min),20.0,0
+Qwen4 8-bit (Q8_0),1,n32-et-asc,eye-tracking,pass,pass,finished,9.9,142208
+Qwen4 8-bit (Q8_0),1,n33-et-audit,eye-tracking,pass,pass,finished,6.3,80504
+Qwen4 8-bit (Q8_0),1,n35-fmri-confounds,fMRI,pass,pass,finished,3.1,45293
+Qwen4 8-bit (Q8_0),2,n01-lit-exhaustive,literature search,fail,fail,turn limit (60),4.0,40693
+Qwen4 8-bit (Q8_0),2,n02-lit-factcheck,literature search,pass,pass,finished,2.6,34578
+Qwen4 8-bit (Q8_0),2,n03-lit-refs,literature search,fail,pass,finished,3.7,52241
+Qwen4 8-bit (Q8_0),2,n04-lit-anomalies,literature search,pass,pass,finished,3.2,41002
+Qwen4 8-bit (Q8_0),2,n05-lean-sort,Lean proof,pass,pass,finished,3.8,53956
+Qwen4 8-bit (Q8_0),2,n06-lean-repair,Lean proof,pass,pass,finished,2.6,38146
+Qwen4 8-bit (Q8_0),2,n07-lean-dts,Lean proof,pass,pass,finished,6.4,87398
+Qwen4 8-bit (Q8_0),2,n08-py-multibug,Python,pass,pass,turn limit (60),5.4,80202
+Qwen4 8-bit (Q8_0),2,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,2.3,40045
+Qwen4 8-bit (Q8_0),2,n10-py-perf,Python,fail,pass,finished,7.4,58436
+Qwen4 8-bit (Q8_0),2,n11-rs-zerocopy,Rust,pass,pass,finished,4.0,57529
+Qwen4 8-bit (Q8_0),2,n12-rs-lattice,Rust,pass,pass,finished,10.8,146166
+Qwen4 8-bit (Q8_0),2,n13-rs-pipeline,Rust,pass,pass,finished,10.9,134538
+Qwen4 8-bit (Q8_0),2,n14-rs-multibug,Rust,pass,pass,finished,2.1,29354
+Qwen4 8-bit (Q8_0),2,n15-ts-types,TypeScript,fail,pass,finished,9.8,131320
+Qwen4 8-bit (Q8_0),2,n16-ts-scheduler,TypeScript,pass,pass,finished,4.6,65181
+Qwen4 8-bit (Q8_0),2,n17-ts-refactor,TypeScript,pass,pass,finished,4.5,67849
+Qwen4 8-bit (Q8_0),2,n18-ts-parsec,TypeScript,pass,pass,finished,6.7,91284
+Qwen4 8-bit (Q8_0),2,n19-jl-logit,Julia,pass,pass,turn limit (60),16.4,212965
+Qwen4 8-bit (Q8_0),2,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,5.7,85843
+Qwen4 8-bit (Q8_0),2,n21-jl-perf,Julia,pass,pass,finished,4.2,55067
+Qwen4 8-bit (Q8_0),2,n22-jl-dispatch,Julia,pass,pass,finished,6.3,92558
+Qwen4 8-bit (Q8_0),2,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,2.6,37844
+Qwen4 8-bit (Q8_0),2,n24-r-permtest,R,pass,pass,finished,6.7,93257
+Qwen4 8-bit (Q8_0),2,n25-hs-ccg,Haskell,fail,pass,finished,12.5,91551
+Qwen4 8-bit (Q8_0),2,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,4.2,66188
+Qwen4 8-bit (Q8_0),2,n27-fmri-nifti,fMRI,pass,pass,finished,6.5,100445
+Qwen4 8-bit (Q8_0),2,n28-fmri-glm,fMRI,pass,pass,finished,3.7,54808
+Qwen4 8-bit (Q8_0),2,n29-fmri-qc,fMRI,pass,pass,finished,8.6,121815
+Qwen4 8-bit (Q8_0),2,n30-fmri-cluster,fMRI,pass,pass,finished,5.8,78731
+Qwen4 8-bit (Q8_0),2,n31-lean-lemmas,Lean proof,pass,pass,finished,14.1,222441
+Qwen4 8-bit (Q8_0),2,n32-et-asc,eye-tracking,pass,pass,finished,17.3,187108
+Qwen4 8-bit (Q8_0),2,n33-et-audit,eye-tracking,pass,pass,finished,17.1,248031
+Qwen4 8-bit (Q8_0),2,n35-fmri-confounds,fMRI,pass,pass,finished,4.7,75700
+Qwen4 8-bit (Q8_0),3,n01-lit-exhaustive,literature search,pass,pass,finished,8.6,103623
+Qwen4 8-bit (Q8_0),3,n02-lit-factcheck,literature search,pass,pass,finished,2.6,37537
+Qwen4 8-bit (Q8_0),3,n03-lit-refs,literature search,pass,pass,finished,4.1,54340
+Qwen4 8-bit (Q8_0),3,n04-lit-anomalies,literature search,pass,pass,finished,6.3,83046
+Qwen4 8-bit (Q8_0),3,n05-lean-sort,Lean proof,pass,pass,finished,5.5,77691
+Qwen4 8-bit (Q8_0),3,n06-lean-repair,Lean proof,pass,pass,finished,5.4,75496
+Qwen4 8-bit (Q8_0),3,n07-lean-dts,Lean proof,pass,pass,turn limit (60),15.4,222443
+Qwen4 8-bit (Q8_0),3,n08-py-multibug,Python,pass,pass,finished,3.5,48573
+Qwen4 8-bit (Q8_0),3,n09-py-eyealign,Python · eye-tracking,pass,pass,finished,4.8,75679
+Qwen4 8-bit (Q8_0),3,n10-py-perf,Python,fail,pass,finished,9.2,91052
+Qwen4 8-bit (Q8_0),3,n11-rs-zerocopy,Rust,pass,pass,finished,7.8,115004
+Qwen4 8-bit (Q8_0),3,n12-rs-lattice,Rust,pass,pass,finished,12.9,168255
+Qwen4 8-bit (Q8_0),3,n13-rs-pipeline,Rust,pass,pass,finished,10.1,134157
+Qwen4 8-bit (Q8_0),3,n14-rs-multibug,Rust,pass,pass,finished,2.5,33173
+Qwen4 8-bit (Q8_0),3,n15-ts-types,TypeScript,fail,pass,finished,3.9,50688
+Qwen4 8-bit (Q8_0),3,n16-ts-scheduler,TypeScript,pass,pass,finished,6.3,90028
+Qwen4 8-bit (Q8_0),3,n17-ts-refactor,TypeScript,pass,pass,finished,3.0,38912
+Qwen4 8-bit (Q8_0),3,n18-ts-parsec,TypeScript,pass,pass,finished,9.3,129695
+Qwen4 8-bit (Q8_0),3,n19-jl-logit,Julia,fail,pass,turn limit (60),14.5,192625
+Qwen4 8-bit (Q8_0),3,n20-jl-hmm,Julia · eye-tracking,fail,pass,finished,2.7,39513
+Qwen4 8-bit (Q8_0),3,n21-jl-perf,Julia,pass,pass,finished,12.8,175488
+Qwen4 8-bit (Q8_0),3,n22-jl-dispatch,Julia,pass,pass,turn limit (60),15.5,204680
+Qwen4 8-bit (Q8_0),3,n23-r-readmeasures,R · eye-tracking,pass,pass,finished,3.0,46583
+Qwen4 8-bit (Q8_0),3,n24-r-permtest,R,pass,pass,finished,6.3,90082
+Qwen4 8-bit (Q8_0),3,n25-hs-ccg,Haskell,pass,pass,finished,5.1,68529
+Qwen4 8-bit (Q8_0),3,n26-hs-multibug,Haskell · eye-tracking,pass,pass,finished,5.8,50397
+Qwen4 8-bit (Q8_0),3,n27-fmri-nifti,fMRI,pass,pass,finished,4.4,65782
+Qwen4 8-bit (Q8_0),3,n28-fmri-glm,fMRI,pass,pass,finished,7.2,101830
+Qwen4 8-bit (Q8_0),3,n29-fmri-qc,fMRI,fail,pass,finished,5.6,85692
+Qwen4 8-bit (Q8_0),3,n30-fmri-cluster,fMRI,pass,pass,finished,7.5,104510
+Qwen4 8-bit (Q8_0),3,n31-lean-lemmas,Lean proof,pass,pass,finished,18.3,272424
+Qwen4 8-bit (Q8_0),3,n32-et-asc,eye-tracking,pass,pass,finished,12.0,177205
+Qwen4 8-bit (Q8_0),3,n33-et-audit,eye-tracking,pass,pass,finished,5.6,75137
+Qwen4 8-bit (Q8_0),3,n35-fmri-confounds,fMRI,pass,pass,finished,4.6,67784

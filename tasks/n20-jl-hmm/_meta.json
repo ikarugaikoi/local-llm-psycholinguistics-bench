@@ -1,0 +1,25 @@
+{
+  "id": "n20-jl-hmm",
+  "lang": "julia",
+  "visible_cmd": [
+    "julia",
+    "visible.jl"
+  ],
+  "hidden_cmd": [
+    "julia",
+    "hidden.jl"
+  ],
+  "visible_test_files": [
+    "visible.jl"
+  ],
+  "allowed_bash": [
+    "julia",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 14,
+  "what_it_discriminates": "Tests stable smoothing and path decoding as well as pooled EM sufficient statistics across trial boundaries and unreachable states.",
+  "notes": "The hidden oracle exhaustively enumerates short state paths."
+}

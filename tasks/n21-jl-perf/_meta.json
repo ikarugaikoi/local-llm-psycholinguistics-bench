@@ -1,0 +1,25 @@
+{
+  "id": "n21-jl-perf",
+  "lang": "julia",
+  "visible_cmd": [
+    "julia",
+    "visible.jl"
+  ],
+  "hidden_cmd": [
+    "julia",
+    "hidden.jl"
+  ],
+  "visible_test_files": [
+    "visible.jl"
+  ],
+  "allowed_bash": [
+    "julia",
+    "ls",
+    "cat"
+  ],
+  "kind": "refactor",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Tests whether a correct window refactor can reuse caller-owned storage and avoid rescanning each window while preserving boundary and integer semantics.",
+  "notes": "Run timing on one Julia process. The hidden test calibrates against a warmed full-window scan."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "n19-jl-logit",
+  "lang": "julia",
+  "visible_cmd": [
+    "julia",
+    "visible.jl"
+  ],
+  "hidden_cmd": [
+    "julia",
+    "hidden.jl"
+  ],
+  "visible_test_files": [
+    "visible.jl"
+  ],
+  "allowed_bash": [
+    "julia",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 12,
+  "what_it_discriminates": "Distinguishes genuine separation from finite offset-adjusted fits, and frequency-weighted information from relative-weight covariance.",
+  "notes": "Copy all flat hidden Julia files, including the independent high-precision oracle, into the run directory."
+}

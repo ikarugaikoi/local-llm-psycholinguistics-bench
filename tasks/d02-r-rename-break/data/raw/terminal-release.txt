@@ -1,0 +1,2 @@
+Region dump 4.1 — field changes
+The per-region target_relative field from 3.x was retired. boundary.target and boundary.current are now absolute bunsetsu indices on the same passage card (both start at one). In v3 the sign of target_relative was negative on the approach to the target. Screen-reader frames and the kept flag retain their old coding.

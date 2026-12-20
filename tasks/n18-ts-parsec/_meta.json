@@ -1,0 +1,26 @@
+{
+  "id": "n18-ts-parsec",
+  "lang": "typescript",
+  "visible_cmd": [
+    "node",
+    "visible.mjs"
+  ],
+  "hidden_cmd": [
+    "node",
+    "hidden.mjs"
+  ],
+  "visible_test_files": [
+    "visible.mjs"
+  ],
+  "allowed_bash": [
+    "node",
+    "tsc",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 12,
+  "what_it_discriminates": "Tests generic parser composition, partial failure and tied expectations alongside a recursive settings grammar with scalar-based diagnostics.",
+  "notes": "Public combinators use UTF-16 cursor offsets. Document diagnostics use code points."
+}

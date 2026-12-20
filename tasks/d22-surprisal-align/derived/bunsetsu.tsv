@@ -1,0 +1,15 @@
+item	layout	region	surface	surprisal_bits
+J001	solid	1	朝、	NA
+J001	solid	2	司書は	6.677049
+J001	solid	3	奥の	6.253760
+J001	solid	4	奥の	6.632497
+J001	solid	5	部屋で	0.000000
+J001	solid	6	資料を	0.000000
+J001	solid	7	静かに	11.296262
+J001	solid	8	探した。	18.237831
+J002	solid	1	夕方、	0.000000
+J002	solid	2	係員は	0.000000
+J002	solid	3	Ａ棟の	NA
+J002	solid	4	書店で	0.846760
+J002	solid	5	資料を	5.472831
+J002	solid	6	探した。	11.662622

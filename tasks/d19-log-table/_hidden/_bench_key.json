@@ -1,0 +1,352 @@
+{
+  "header": [
+    "participant",
+    "date_jst",
+    "main_done",
+    "trial_omissions",
+    "decision",
+    "reason"
+  ],
+  "ledger": [
+    [
+      "V071",
+      "2026-11-01",
+      40,
+      0,
+      "include",
+      "-"
+    ],
+    [
+      "V072",
+      "2026-11-01",
+      48,
+      1,
+      "include",
+      "-"
+    ],
+    [
+      "V073",
+      "2026-11-02",
+      44,
+      2,
+      "include",
+      "-"
+    ],
+    [
+      "V074",
+      "2026-11-02",
+      40,
+      3,
+      "include",
+      "-"
+    ],
+    [
+      "V075",
+      "2026-11-03",
+      48,
+      4,
+      "include",
+      "-"
+    ],
+    [
+      "V076",
+      "2026-11-03",
+      44,
+      5,
+      "exclude",
+      "device"
+    ],
+    [
+      "V077",
+      "2026-11-04",
+      40,
+      6,
+      "include",
+      "-"
+    ],
+    [
+      "V078",
+      "2026-11-04",
+      48,
+      0,
+      "include",
+      "-"
+    ],
+    [
+      "V079",
+      "2026-11-05",
+      44,
+      1,
+      "include",
+      "-"
+    ],
+    [
+      "V080",
+      "2026-11-05",
+      40,
+      2,
+      "include",
+      "-"
+    ],
+    [
+      "V081",
+      "2026-11-06",
+      48,
+      3,
+      "include",
+      "-"
+    ],
+    [
+      "V082",
+      "2026-11-06",
+      44,
+      4,
+      "include",
+      "-"
+    ],
+    [
+      "V083",
+      "2026-11-07",
+      40,
+      5,
+      "exclude",
+      "withdrawn"
+    ],
+    [
+      "V084",
+      "2026-11-07",
+      48,
+      6,
+      "include",
+      "-"
+    ],
+    [
+      "V085",
+      "2026-11-08",
+      44,
+      0,
+      "include",
+      "-"
+    ],
+    [
+      "V086",
+      "2026-11-08",
+      40,
+      1,
+      "include",
+      "-"
+    ],
+    [
+      "V087",
+      "2026-11-09",
+      48,
+      2,
+      "include",
+      "-"
+    ],
+    [
+      "V088",
+      "2026-11-09",
+      44,
+      3,
+      "include",
+      "-"
+    ],
+    [
+      "V089",
+      "2026-11-10",
+      40,
+      4,
+      "include",
+      "-"
+    ],
+    [
+      "V090",
+      "2026-11-10",
+      48,
+      5,
+      "include",
+      "-"
+    ],
+    [
+      "V091",
+      "2026-11-11",
+      44,
+      6,
+      "include",
+      "-"
+    ],
+    [
+      "V092",
+      "2026-11-11",
+      40,
+      0,
+      "include",
+      "-"
+    ],
+    [
+      "V093",
+      "2026-11-12",
+      48,
+      1,
+      "include",
+      "-"
+    ],
+    [
+      "V094",
+      "2026-11-12",
+      44,
+      2,
+      "pending",
+      "NA"
+    ],
+    [
+      "V095",
+      "2026-11-13",
+      40,
+      3,
+      "include",
+      "-"
+    ],
+    [
+      "V096",
+      "2026-11-13",
+      48,
+      4,
+      "exclude",
+      "device"
+    ],
+    [
+      "V097",
+      "2026-11-14",
+      44,
+      5,
+      "include",
+      "-"
+    ],
+    [
+      "V098",
+      "2026-11-14",
+      40,
+      6,
+      "include",
+      "-"
+    ],
+    [
+      "V099",
+      "2026-11-15",
+      48,
+      0,
+      "include",
+      "-"
+    ],
+    [
+      "V100",
+      "2026-11-15",
+      44,
+      1,
+      "include",
+      "-"
+    ],
+    [
+      "V101",
+      "2026-11-16",
+      40,
+      2,
+      "include",
+      "-"
+    ],
+    [
+      "V102",
+      "2026-11-16",
+      48,
+      3,
+      "include",
+      "-"
+    ],
+    [
+      "V103",
+      "2026-11-17",
+      44,
+      4,
+      "include",
+      "-"
+    ],
+    [
+      "V104",
+      "2026-11-17",
+      40,
+      5,
+      "include",
+      "-"
+    ],
+    [
+      "V105",
+      "2026-11-18",
+      48,
+      6,
+      "exclude",
+      "wrong_list"
+    ],
+    [
+      "V106",
+      "2026-11-18",
+      44,
+      0,
+      "include",
+      "-"
+    ]
+  ],
+  "orphan": "V094",
+  "logfile": "dock_041.tsv",
+  "initial": {
+    "admin/room-invoice.tsv": "c85ed2788032e2d10ff93cfe703f46ecc0b48bc816147243f0e7627384a82dde",
+    "ledger/october.tsv": "d081161a5b9cb9db594d7b469b1340017a519cf033e26838e438ab7d21f7e555",
+    "ledger/登记口径.md": "c052ceaa7135a29e18a40ccdc389a0283ab809c736fe4e9c1620e2c69f2c2022",
+    "logs/nov/dock_011.tsv": "31c254038cf6f5216e5da85f1d77f91403070bf4062f20cea89d672be882e113",
+    "logs/nov/dock_012.jsonl": "b751c20ba651dce02d0ec5ebcabafc184fac8b0519e6915373692563676fb962",
+    "logs/nov/dock_013.jsonl": "862d2a3c71694b92bdf499289f4b1bc07aa21823274c647163b39be6378bc167",
+    "logs/nov/dock_014.jsonl": "327480c641980b6722b1aa2b1f1315e966dee0e2b82f0735cd4ade3b3a1e17a8",
+    "logs/nov/dock_015.jsonl": "6808d23eda3ae8cae80aee59c7fff7b8ef7ef203868115e2a95d809d33b90509",
+    "logs/nov/dock_016.tsv": "7f796a271efbc9a1285cde39b2af8b73c23e4aed810011cd81c18ceacd5c6fd3",
+    "logs/nov/dock_017.tsv": "85ecd217c0b57513f51b7476c9102626e2455480da0c0381419eb35fdf2004d8",
+    "logs/nov/dock_018.tsv": "80243b295f820e7badd2b06a0c8f6ebe7d808afe5c7180778d0fd63b84d5915e",
+    "logs/nov/dock_019.tsv": "3e8b4326c07e512c88902e8b3934015fe6afef681f55e18aa67241eb3b522a87",
+    "logs/nov/dock_020.jsonl": "09932359b38a3709e945c3e69f27471e653702b5fbc01ecfc8b37d32d96838ae",
+    "logs/nov/dock_021.jsonl": "4187193063c68ca6f6436a58b3112bf005f4783d8bd06b10b4b2582f5e528578",
+    "logs/nov/dock_022.jsonl": "8c0adc8d5fafb6f512061acb3325d73222f94e79857e84cf9f76f9b6081d557a",
+    "logs/nov/dock_023.tsv": "b4faaafeb192e0284c6f20c4c8b2bb15dff04a5c6a6644da0d0264bd797878ca",
+    "logs/nov/dock_024.jsonl": "982d0776a87fc8357d237af38149853ae1631baf85109d0efbdb6d9044e68a88",
+    "logs/nov/dock_025.jsonl": "6a8b411a37c3a55a8028810b6bc0fbe98040ff66f32da6a7aa41fca059212237",
+    "logs/nov/dock_026.jsonl": "24ab3ca721546f05b9a7a2bb924901a0ea99c69c46fc8a2409c29c4c5797be6f",
+    "logs/nov/dock_027.tsv": "84d06491e00cbfdcddabaac34fcef8fdb9484dfbb3d85a42254fff2395e1fabc",
+    "logs/nov/dock_028.tsv": "3e686d3f3f1b0a2add05a9b59a8026c381d2538ff36049b84914eddbbf7b0812",
+    "logs/nov/dock_029.tsv": "e9a368123bf9b97686a820d2a9e2ef2b85546356929306a9bcdb850e7c5179a9",
+    "logs/nov/dock_030.jsonl": "68f4f3491040c2f17c965760c8b0564c3963a05f6fc246e1815292d5e0238a54",
+    "logs/nov/dock_031.jsonl": "74643b0155294d21db48c0399fec4aad371943f936d7e0a349c61042cc1b8342",
+    "logs/nov/dock_032.tsv": "32272817a3580ff2a85db8fd066840abb371d608fed272894fb9f884ed5327b0",
+    "logs/nov/dock_033.tsv": "4b799dce9f5e6d828fdf4d001cde107c88c666d0bb8db2053062f27fd6f43299",
+    "logs/nov/dock_034.tsv": "fbd06a8e2d9671a9759862df8f3621534ea867a7befd301a4e929e439cf12bc4",
+    "logs/nov/dock_035.jsonl": "3a9fce7eb018f62765e1142f6adb8d3dadf1df5d6495a7f163ad282cce96b4aa",
+    "logs/nov/dock_036.jsonl": "e429083b5b64054d70a74442e148bb13374ab1c46d82336260e94b4ec38b31fb",
+    "logs/nov/dock_037.tsv": "08b1e4949812e22b15fa419dbc709019efa170ec07b7df16cb35c0fb2e6b6762",
+    "logs/nov/dock_038.jsonl": "dc972f0db1247a5d30b9116f4aec20cf0f8a82a6343bffbef17d157ea5da6aa4",
+    "logs/nov/dock_039.jsonl": "f9e7e08add4bc536275bcf904feef18461cc3fe385eb73bc65b87c959e0271ed",
+    "logs/nov/dock_040.tsv": "3cb7902e9eb35689323558a86d3a1b9cb936340855b65dd509a6eaccfedc96f3",
+    "logs/nov/dock_041.tsv": "6fe2a8a0b3ef7af192ff08aff5d6a2a9d0895a8b43193907a13453c2ad0eb609",
+    "logs/nov/dock_042.tsv": "928edcc644fe2fe7150d00de70bf8ad1b584b4357bffffb9fec65a8822210747",
+    "logs/nov/dock_043.jsonl": "5dbf7eebf71b2c416a42fd4fb0b4286c1b92fbed6b0bd719067c14861f8065d8",
+    "logs/nov/dock_044.jsonl": "4affc6954bb7b61717be6c7e320e703f63168384bf419f641e1b6d4aaa4f0009",
+    "logs/nov/dock_045.tsv": "a232a8ca21e3a7c5c16ef9a98dfd3e662a74f684e397794ae34782ed4324cd49",
+    "logs/nov/dock_046.tsv": "aea6a798a0646d3f34c414125c823560bd4facd728a1d9076fd5d4e2f7303c60",
+    "logs/设备交接.md": "a8c564c7d2806d45c5f931be50484bf161bd488c57f0ce515480bff0916fed52"
+  },
+  "mutable": [],
+  "protected_dirs": [
+    "logs",
+    "admin"
+  ],
+  "appendable": {
+    "ledger/登记口径.md": 671
+  }
+}

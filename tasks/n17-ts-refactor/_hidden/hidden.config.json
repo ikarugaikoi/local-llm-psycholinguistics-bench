@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "files": [
+    "api.ts",
+    "address.ts",
+    "catalog.ts",
+    "links.ts",
+    "archive.ts",
+    "report.ts",
+    "corpus.ts",
+    "bookmarks.ts",
+    "surface.ts"
+  ]
+}

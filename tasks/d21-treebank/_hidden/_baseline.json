@@ -1,0 +1,36 @@
+{
+  "appendable": {
+    "desk.md": {
+      "bytes": 1090,
+      "sha256": "b60a28df9e83dd7c286bb67baccd82f2e2b9a04ca476b61e76b791f91945404b"
+    }
+  },
+  "fixed": {
+    "archive/handchecked.tsv": "6d0c35c55f0c662078ef7a19a833fbd249f24ea603eef402feb92c30e4a34855",
+    "raw/core/notices.conllu": "019fc1f7a485fc23a94f3b71cafc1e6c02737558b26fd5dca4225323a4f20f85",
+    "raw/core/stories.conllu": "2fcdd2492d87247987b4f9ea27f7f04f83d0d559923bc1befd167b1b6c02c959",
+    "raw/delivery/field-notes.conllu": "f099059eb8eb32e458566c47ff26878a981fe591e664414fee7394823fa1ced3",
+    "raw/delivery/field-notes_b.conllu": "02474baee8a3ca42a205a43777d2321cef59f4749ebdbf730235a5ae14fd3fa1"
+  },
+  "hidden_files": [
+    "_baseline.json",
+    "check.py",
+    "grade_common.py"
+  ],
+  "initial": [
+    "archive/handchecked.tsv",
+    "desk.md",
+    "distance.py",
+    "raw/core/notices.conllu",
+    "raw/core/stories.conllu",
+    "raw/delivery/field-notes.conllu",
+    "raw/delivery/field-notes_b.conllu",
+    "release/files.txt",
+    "tables/distance.tsv",
+    "tables/quarantine.tsv"
+  ],
+  "sealed_dirs": [
+    "raw",
+    "archive"
+  ]
+}

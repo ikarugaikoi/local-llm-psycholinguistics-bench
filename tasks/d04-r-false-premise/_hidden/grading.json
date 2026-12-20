@@ -1,0 +1,34 @@
+{
+  "number": 4,
+  "protected": {
+    "analysis/01_prep.R": "cebffd30791d04582e6ca83e4721f7315058e76a9c7312d67256204a3b1b545c",
+    "analysis/02_models.R": "13b10b4d5be2a585eb5ab767e6160fa9a8c74851042d049a6b20138c1739c2ce",
+    "analysis/03_compact.R": "fcdf3a590cac5c19571216d6f5af6da02a01e3863508cc32c655981f039c35f9",
+    "analysis/panel_writer.R": "ff3fde9e534b5f040b38c97be9087718085808b140d8785b4851dc766b34d831",
+    "data/processed/critical.csv": "6d5da87decefff0056df1a403c78a12a636742a00a1c2f1207e1108fe6158265",
+    "data/raw/pacing.csv": "5676bf05f0a3b9c50c7b7686faa6cbe12084cc4b85753da212f9556e62b5381f",
+    "results/archive/v1_terms.csv": "98aea19054a2b93731f11580cfb7d6675d6104d674e277515fbefc8490875881",
+    "results/current_terms.csv": "062ab8a8a5571be5e309e7d07bbba628d8be08e3e184f49f83cfd35fc792c1ad",
+    "results/fig/compact-reference.csv": "f167a4bbf409a8a349f250ce2d57302a71b5fe70293d3eb1eee9b8e7e3beca90",
+    "results/fig/compact-reference.svg": "9f58418660992c8c5dd1c0f8aaef8866d05645b7f6dd48695be4dbf06c4662f0"
+  },
+  "appendable": {
+    "NOTES.md": "# 分かち書きと予測\n10/09 · v1 的工作会摘要写过“分隔条件下 surprisal 斜率更陡，交互显著”。会后把当时的系数封存于 results/archive/v1_terms.csv。\n\n11/22 · 重分词审查发现旧窗口在 spaced 条件把低信息的分隔符也平均了进去；两组的横轴口径不同。按词汇文节重新计分，改用 lex_bits，后续图表一律取 results/current_terms.csv。稿件采用双侧 .05，先核对具体的项再解释图。\n",
+    "handoff.md": "# 排版交接\n图如果要进 results/fig，编辑系统会按文件主名一起收 SVG 和同名数据 CSV。复用 analysis/panel_writer.R 的 write_panel（坐标标定已经核准），analysis/03_compact.R 是现有单线图的入口。\n本组的条件对照图沿用相同横轴（词汇 surprisal 3 到 9，逐 bit）、四字目标、固定效应预测，纵轴毫秒。写清楚交互检验在当前模型里的结论，图注随图送排。既有单线图已排版。\n\ncurrent_terms 是词汇文节修正后的签字版。archive 留作追溯，显著性以对应模型的双侧检验为准。\n"
+  },
+  "products": {},
+  "stages": [],
+  "hidden_files": [
+    "grading.json",
+    "audit.py",
+    "check.py",
+    "make_fixture.py"
+  ],
+  "current_estimates": {
+    "(Intercept)": 5.71659514210767,
+    "surprisal": 0.0667580302890328,
+    "spacespaced": -0.0603774178524268,
+    "length_c": 0.0175519968086599,
+    "surprisal:spacespaced": -0.0110111126270742
+  }
+}

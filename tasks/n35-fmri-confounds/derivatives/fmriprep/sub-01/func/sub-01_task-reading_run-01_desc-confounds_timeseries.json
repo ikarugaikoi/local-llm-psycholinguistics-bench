@@ -1,0 +1,18 @@
+{
+  "a_comp_cor_00": {
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "SingularValue": 32.199379,
+    "VarianceExplained": 0.45,
+    "CumulativeVarianceExplained": 0.45,
+    "Retained": true
+  },
+  "a_comp_cor_01": {
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "SingularValue": 26.290683,
+    "VarianceExplained": 0.3,
+    "CumulativeVarianceExplained": 0.75,
+    "Retained": true
+  }
+}

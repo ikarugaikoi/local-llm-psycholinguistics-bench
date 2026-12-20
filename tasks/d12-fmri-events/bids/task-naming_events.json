@@ -1,0 +1,18 @@
+{
+  "onset": {
+    "Description": "Time from start of acquisition",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Display duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Levels": {
+      "word": "Printed noun",
+      "picture": "Line drawing",
+      "cue": "Cue",
+      "catch": "Response check"
+    }
+  }
+}

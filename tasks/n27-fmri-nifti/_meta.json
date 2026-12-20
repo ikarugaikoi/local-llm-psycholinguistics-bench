@@ -1,0 +1,25 @@
+{
+  "id": "n27-fmri-nifti",
+  "lang": "python",
+  "visible_cmd": [
+    "python3",
+    "test_visible.py"
+  ],
+  "hidden_cmd": [
+    "python3",
+    "test_hidden.py"
+  ],
+  "visible_test_files": [
+    "test_visible.py"
+  ],
+  "allowed_bash": [
+    "python3",
+    "ls",
+    "cat"
+  ],
+  "kind": "implement",
+  "difficulty": "hard",
+  "est_minutes_strong_agent": 10,
+  "what_it_discriminates": "Discriminates byte-accurate volume decoding from codecs that only round-trip their own files. Independent streams vary endian, layout, scaling and spatial forms.",
+  "notes": "NumPy and SciPy available. Keep calibration.nii with the task."
+}
