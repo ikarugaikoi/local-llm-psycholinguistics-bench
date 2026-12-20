@@ -83,7 +83,7 @@ The narration was generated with Drama 3 (mlx-community 4-bit). For each languag
 |---|---|---|
 | Chinese | 1 | 今天天气还不错，下午我在窗边看了一会儿书。等一下要不要一起喝杯茶？ |
 | Japanese | 3 | 今日はなかなかいい天気ですね。午後は窓辺でしばらく本を読んでいました。あとで一緒にお茶でもどうですか？ |
-| English | 3 | The weather's pretty nice today. I spent the afternoon reading by the window. Would you like to have some tea together later? |
+| English | 4 | The weather's pretty nice today. I spent the afternoon reading by the window. Would you like to have some tea together later? |
 | Korean | 4 | 오늘 날씨가 꽤 좋네요. 오후에는 창가에서 잠깐 책을 읽었어요. 이따가 같이 차 한잔할래요? |
 
 The generated reference clips are in `video/voice/`. Using them directly is the most reliable way to get the same voices, since GPU math can differ slightly across machines and versions.
